@@ -1,0 +1,18 @@
+# ClearEMI
+
+> AI Consumer Defense & Grievance Shield
+
+ClearEMI is an advanced consumer financial defense platform that automates bank statement audits, detects fraudulent bounce fees and phishing traps, calculates exact refunds with GST, and drafts formal RBI-compliant grievances.
+
+## Core Features
+- Bounce Verifier: Detects duplicate debits, wrongful bounce charges, and failed mandate mismatches.
+- Fake Payment Detector: Scans receipts and payment proofs against bank statements.
+- Statement Explainer: Translates complex financial statements into clear language in English, Telugu, and Hindi.
+- Official Ticket Tracker: Monitors escalation timelines (30-day RBI window) and maps official lender contacts.
+- Safety Shield: Analyzes harassment text and phishing messages while prioritizing mental health resources.
+
+## Key Links
+- [Home](https://clearemi.com)
+- [Dashboard](https://clearemi.com/app)
+- [Demo Scenarios](https://clearemi.com/demo)
+- [Safety Shield](https://clearemi.com/safety)
