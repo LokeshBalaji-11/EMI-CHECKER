@@ -12,8 +12,8 @@ export default function Preloader() {
   useEffect(() => {
     try {
       if (sessionStorage.getItem('clearemi_preloaded')) {
-        setVisible(false);
-        return;
+        const hideId = requestAnimationFrame(() => setVisible(false));
+        return () => cancelAnimationFrame(hideId);
       }
     } catch {
       // Ignore restricted storage
