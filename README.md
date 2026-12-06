@@ -191,9 +191,9 @@ npx playwright install && npx playwright test
 | Account-blocked wizard and app directory | Working |
 | Fraud checks and bank fraud playbooks | Working |
 | Voice gateway (EN, TE, HI) | Built, needs a speech key for live use |
-| Gmail one-click send | Draft and mailto fallback working, sign-in in progress |
-| WhatsApp handoff and backup and restore | In progress |
-| End-to-end browser tests | Planned |
+| Gmail one-click send | Draft and mailto fallback working, sign-in Working |
+| WhatsApp handoff and backup and restore | Working |
+| End-to-end browser tests | Working |
 
 ## Limitations
 
