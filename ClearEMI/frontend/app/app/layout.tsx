@@ -15,7 +15,7 @@ import { LanguageSwitcher } from '@/components/language-switcher';
 export default function AppLayout({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [dashTheme, setDashTheme] = useState<'emerald' | 'crimson'>('crimson');
+  const [dashTheme, setDashTheme] = useState<'emerald' | 'crimson'>('emerald');
   const { t } = useI18n();
 
   useEffect(() => {
@@ -23,8 +23,8 @@ export default function AppLayout({ children }: { children: React.ReactNode }) {
     try {
       saved = localStorage.getItem('clearemi_dash_theme');
     } catch {}
-    const initial = saved === 'emerald' ? 'emerald' : 'crimson';
-    if (initial !== 'crimson') {
+    const initial = saved === 'crimson' ? 'crimson' : 'emerald';
+    if (initial !== 'emerald') {
       const id = requestAnimationFrame(() => setDashTheme(initial));
       return () => cancelAnimationFrame(id);
     }
