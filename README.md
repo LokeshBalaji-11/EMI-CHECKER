@@ -10,7 +10,7 @@
 
 > Built for **INNOVATE INDIA Hackathon 2026**.
 
-**Live demo:** `<add link>` &nbsp;|&nbsp; **Demo video:** `<add link>`
+**Live demo:** https://clearemi-frontend.onrender.com &nbsp; | &nbsp; **Demo video:** https://youtu.be/VprLbVVHB7E
 
 > **Try it in 2 minutes:** open the app and switch on **Judge Mode**. It needs no login, no microphone and no API keys.
 
@@ -212,8 +212,7 @@ npx playwright install && npx playwright test
 
 ## Team
 
-`<Team name>` — `<names and roles>`
+mudraboyinalokeahbalaji team 
 
 ## License
-
-`<Choose a license, for example MIT, and add a LICENSE file>`
+MIT 
