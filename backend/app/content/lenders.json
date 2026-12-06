@@ -1,0 +1,95 @@
+[
+  {
+    "lender": "HDFC Bank",
+    "aliases": ["HDFC", "HDFC BANK LTD"],
+    "domains": ["hdfcbank.com"],
+    "message_domains": ["hdfcbank.com", "hdfcbk.io"],
+    "sender_ids": ["HDFCBK", "HDFCBN"],
+    "message_security_source_url": "https://www.facebook.com/HDFC.bank/videos/secure-banking-tips/676247193795956/",
+    "grievance_email": "grievance.redressal@hdfcbank.com",
+    "form_url": "https://www.hdfcbank.com/personal/need-help/grievance-redressal",
+    "source_url": "https://www.hdfcbank.com/grievance",
+    "last_verified": "2026-01-01"
+  },
+  {
+    "lender": "ICICI Bank",
+    "aliases": ["ICICI", "ICICI BANK"],
+    "domains": ["icicibank.com"],
+    "grievance_email": "head.grievanceredressal@icicibank.com",
+    "form_url": "https://www.icicibank.com/support/grievance-redressal",
+    "source_url": "https://www.icicibank.com/grievance",
+    "last_verified": "2026-01-01"
+  },
+  {
+    "lender": "State Bank of India",
+    "aliases": ["SBI", "STATE BANK OF INDIA"],
+    "domains": ["sbi.co.in"],
+    "grievance_email": "agmcustomer.lhodel@sbi.co.in",
+    "form_url": "https://sbi.co.in/web/customer-care/grievance-redressal",
+    "source_url": "https://sbi.co.in/grievance",
+    "last_verified": "2026-01-01"
+  },
+  {
+    "lender": "Axis Bank",
+    "aliases": ["AXIS", "AXIS BANK"],
+    "domains": ["axisbank.com"],
+    "grievance_email": "pno.axisbank.com",
+    "form_url": "https://www.axisbank.com/support/grievance-redressal",
+    "source_url": "https://www.axisbank.com/grievance",
+    "last_verified": "2026-01-01"
+  },
+  {
+    "lender": "Kotak Mahindra Bank",
+    "aliases": ["KOTAK", "KOTAK BANK"],
+    "domains": ["kotak.com"],
+    "grievance_email": "service.head@kotak.com",
+    "form_url": "https://www.kotak.com/en/customer-service/grievance-redressal.html",
+    "source_url": "https://www.kotak.com/grievance",
+    "last_verified": "2026-01-01"
+  },
+  {
+    "lender": "IndusInd Bank",
+    "aliases": ["INDUSIND"],
+    "domains": ["indusind.com"],
+    "grievance_email": "nodal.officer@indusind.com",
+    "form_url": "https://www.indusind.com/in/en/personal/grievance-redressal.html",
+    "source_url": "https://www.indusind.com/grievance",
+    "last_verified": "2026-01-01"
+  },
+  {
+    "lender": "Bank of Baroda",
+    "aliases": ["BOB", "BANK OF BARODA"],
+    "domains": ["bankofbaroda.in"],
+    "grievance_email": "gm.ops@bankofbaroda.com",
+    "form_url": "https://www.bankofbaroda.in/writeto-us.htm",
+    "source_url": "https://www.bankofbaroda.in/grievance",
+    "last_verified": "2026-01-01"
+  },
+  {
+    "lender": "Punjab National Bank",
+    "aliases": ["PNB", "PUNJAB NATIONAL BANK"],
+    "domains": ["pnbindia.in"],
+    "grievance_email": "care@pnb.co.in",
+    "form_url": "https://www.pnbindia.in/grievance-redressal.aspx",
+    "source_url": "https://www.pnbindia.in/grievance",
+    "last_verified": "2026-01-01"
+  },
+  {
+    "lender": "Bajaj Finance",
+    "aliases": ["BAJAJ", "BAJAJ FINSERV"],
+    "domains": ["bajajfinserv.in"],
+    "grievance_email": "grievance.service@bajajfinserv.in",
+    "form_url": "https://www.bajajfinserv.in/all-queries-grievances",
+    "source_url": "https://www.bajajfinserv.in/grievance",
+    "last_verified": "2026-01-01"
+  },
+  {
+    "lender": "Tata Capital",
+    "aliases": ["TATA", "TATA CAPITAL"],
+    "domains": ["tatacapital.com"],
+    "grievance_email": "customercare@tatacapital.com",
+    "form_url": "https://www.tatacapital.com/contact-us/grievance-redressal.html",
+    "source_url": "https://www.tatacapital.com/grievance",
+    "last_verified": "2026-01-01"
+  }
+]

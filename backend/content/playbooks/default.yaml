@@ -1,0 +1,84 @@
+- case_type: default
+  state: draft
+  conditions:
+    max_age_days: null
+    min_evidence_grade: null
+    last_event: null
+  next_action: "Submit ticket to lender"
+  why: "Ticket is currently in draft state and has not been transmitted to the lender."
+  deadline_days: 3
+  reference: "Initial submission checklist"
+  severity: "medium"
+
+- case_type: default
+  state: submitted
+  conditions:
+    max_age_days: 7
+    min_evidence_grade: null
+    last_event: null
+  next_action: "Follow up for acknowledgment"
+  why: "Lender has received the submission but has not acknowledged within SLA."
+  deadline_days: 7
+  reference: "Lender acknowledgment protocol"
+  severity: "high"
+
+- case_type: default
+  state: acknowledged
+  conditions:
+    min_evidence_grade: "Moderate"
+  next_action: "Review lender response and prepare counter-evidence"
+  why: "Lender acknowledged the dispute. Review their response and supply any requested documents."
+  deadline_days: 14
+  reference: "Evidence packaging guide"
+  severity: "medium"
+
+- case_type: default
+  state: under_review
+  conditions:
+    min_evidence_grade: null
+  next_action: "Monitor investigation progress"
+  why: "Case is under active lender review. Await formal decision."
+  deadline_days: 21
+  reference: "Regulatory timeline tracking"
+  severity: "low"
+
+- case_type: default
+  state: escalated
+  conditions:
+    min_evidence_grade: null
+  next_action: "Prepare Ombudsman complaint"
+  why: "Lender failed to resolve within the statutory window. Escalate to Banking Ombudsman."
+  deadline_days: 30
+  reference: "Ombudsman pre-fill template"
+  severity: "critical"
+
+- case_type: default
+  state: resolved
+  conditions:
+    min_evidence_grade: null
+  next_action: "Archive or verify refund receipt"
+  why: "Case has been successfully resolved. Verify refund in account."
+  deadline_days: 5
+  reference: "Resolution sign-off"
+  severity: "low"
+
+- case_type: default
+  state: rejected
+  conditions:
+    min_evidence_grade: null
+  next_action: "File Ombudsman escalation or supplemental dispute"
+  why: "Lender rejected the dispute claim. Immediate escalation recommended."
+  deadline_days: 7
+  reference: "Rejection appeal playbook"
+  severity: "critical"
+
+# Specific case type playbooks for excess_charge / wrongful_debit
+- case_type: excess_charge
+  state: acknowledged
+  conditions:
+    min_evidence_grade: "Strong"
+  next_action: "Request full fee refund plus statutory interest"
+  why: "Evidence grade is strong. Demand immediate reversal of excess charges."
+  deadline_days: 10
+  reference: "Excess charge refund checklist"
+  severity: "high"

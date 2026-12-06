@@ -1,0 +1,68 @@
+source: "Payment-provider list pending verification against NPCI"
+codes:
+  "01":
+    code: "01"
+    cause_category: "customer"
+    plain_language_meaning: "Insufficient funds in the account."
+    effect_on_verdict: "Legitimate debit failure / valid return."
+    recommended_claim: "None (maintain adequate balance)."
+  "04":
+    code: "04"
+    cause_category: "bank"
+    plain_language_meaning: "Account closed, transferred, or non-existent."
+    effect_on_verdict: "Invalid presentation / bank error if mandate active after closure."
+    recommended_claim: "Refund of presentation charges."
+  "13":
+    code: "13"
+    cause_category: "customer"
+    plain_language_meaning: "Accountholder deceased."
+    effect_on_verdict: "Invalid transaction."
+    recommended_claim: "None."
+  "14":
+    code: "14"
+    cause_category: "bank"
+    plain_language_meaning: "Account blocked or frozen."
+    effect_on_verdict: "Transaction declined due to account freeze."
+    recommended_claim: "Resolve account freeze with bank."
+  "15":
+    code: "15"
+    cause_category: "lender"
+    plain_language_meaning: "Mandate cancelled, expired, or invalid."
+    effect_on_verdict: "Wrongful presentation / unauthorized debit attempt after cancellation."
+    recommended_claim: "Full refund of presentation amount and charges (lender-side cause supports refund even if balance low)."
+  "27":
+    code: "27"
+    cause_category: "customer"
+    plain_language_meaning: "Stop payment instruction given by customer."
+    effect_on_verdict: "Customer stopped payment."
+    recommended_claim: "None."
+  "57":
+    code: "57"
+    cause_category: "duplicate"
+    plain_language_meaning: "Duplicate presentation or duplicate transaction."
+    effect_on_verdict: "Wrongful duplicate charge."
+    recommended_claim: "Full refund of duplicate charge (supports refund claim even when balance was low)."
+  "59":
+    code: "59"
+    cause_category: "bank"
+    plain_language_meaning: "Technical or system error at bank or gateway."
+    effect_on_verdict: "Bank technical error, not customer fault."
+    recommended_claim: "Waiver or refund of bounce charges."
+  "61":
+    code: "61"
+    cause_category: "customer"
+    plain_language_meaning: "Signature mismatch or invalid signatory."
+    effect_on_verdict: "Authorization mismatch."
+    recommended_claim: "Update mandate or signature details with bank."
+  "68":
+    code: "68"
+    cause_category: "customer"
+    plain_language_meaning: "Exceeds arrangement or drawing limit."
+    effect_on_verdict: "Exceeds debit limit."
+    recommended_claim: "None."
+  "reason_unknown":
+    code: "reason_unknown"
+    cause_category: "unknown"
+    plain_language_meaning: "Return reason code is missing or not specified."
+    effect_on_verdict: "Undetermined cause / needs review."
+    recommended_claim: "Ask the lender to state the return reason code in writing."

@@ -1,0 +1,20 @@
+[
+  {
+    "narration": "NACH/BAJAJ FINANCE LTD/123456",
+    "amount": 5000.0,
+    "date": "2026-01-05",
+    "expected_entity_id": "bajaj_finance"
+  },
+  {
+    "narration": "NACH/IDFC FIRST BANK/987654",
+    "amount": 12500.50,
+    "date": "2026-01-10",
+    "expected_entity_id": "idfc_first_bank"
+  },
+  {
+    "narration": "UNKNOWN RECURRING DEBIT 999",
+    "amount": 1000.0,
+    "date": "2026-01-15",
+    "expected_entity_id": "unknown"
+  }
+]

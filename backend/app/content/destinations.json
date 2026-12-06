@@ -1,0 +1,364 @@
+[
+  {
+    "lender": "HDFC Bank",
+    "aliases": [
+      "HDFC"
+    ],
+    "domains": [
+      "hdfcbank.com"
+    ],
+    "grievance_email": null,
+    "form_url": "https://www.hdfcbank.com/personal/need-help/grievance-redressal",
+    "source_url": "https://www.hdfcbank.com/personal/need-help/contact-us",
+    "last_verified": "2026-12-05",
+    "status": "unverified",
+    "entity_type": "scheduled_commercial_bank",
+    "official_domains": [
+      "hdfcbank.com"
+    ],
+    "known_sender_ids": [],
+    "schedule_of_charges_url": "https://www.hdfcbank.com/personal/borrow/popular-loans/personal-loan/fees-and-charges",
+    "grievance_levels": [
+      {
+        "level": "customer_care",
+        "page_url": "https://www.hdfcbank.com/personal/need-help/contact-us"
+      },
+      {
+        "level": "grievance_escalation",
+        "page_url": "https://www.hdfcbank.com/personal/need-help/grievance-redressal"
+      }
+    ]
+  },
+  {
+    "lender": "ICICI Bank",
+    "aliases": [
+      "ICICI"
+    ],
+    "domains": [
+      "icicibank.com"
+    ],
+    "grievance_email": null,
+    "form_url": "https://www.icicibank.com/support/grievance-redressal",
+    "source_url": "https://www.icicibank.com/support",
+    "last_verified": "2026-12-05",
+    "status": "unverified",
+    "entity_type": "scheduled_commercial_bank",
+    "official_domains": [
+      "icicibank.com"
+    ],
+    "known_sender_ids": [],
+    "schedule_of_charges_url": "https://www.icicibank.com/personal-banking/loans/personal-loan/fees-and-charges",
+    "grievance_levels": [
+      {
+        "level": "customer_care",
+        "page_url": "https://www.icicibank.com/support"
+      },
+      {
+        "level": "grievance_escalation",
+        "page_url": "https://www.icicibank.com/support/grievance-redressal"
+      }
+    ]
+  },
+  {
+    "lender": "State Bank of India",
+    "aliases": [
+      "SBI"
+    ],
+    "domains": [
+      "sbi.bank.in",
+      "sbi.co.in"
+    ],
+    "grievance_email": null,
+    "form_url": "https://sbi.bank.in/web/customer-care",
+    "source_url": "https://sbi.bank.in/web/customer-care",
+    "last_verified": "2026-12-05",
+    "status": "unverified",
+    "entity_type": "scheduled_commercial_bank",
+    "official_domains": [
+      "sbi.bank.in",
+      "sbi.co.in"
+    ],
+    "known_sender_ids": [],
+    "schedule_of_charges_url": "https://sbi.bank.in/web/personal-banking/loans/personal-loans",
+    "grievance_levels": [
+      {
+        "level": "customer_care",
+        "page_url": "https://sbi.bank.in/web/customer-care"
+      },
+      {
+        "level": "grievance_escalation",
+        "page_url": "https://sbi.bank.in/web/customer-care"
+      }
+    ]
+  },
+  {
+    "lender": "Axis Bank",
+    "aliases": [
+      "Axis"
+    ],
+    "domains": [
+      "axisbank.com"
+    ],
+    "grievance_email": null,
+    "form_url": "https://www.axisbank.com/contact-us/grievance-redressal",
+    "source_url": "https://www.axisbank.com/contact-us",
+    "last_verified": "2026-12-05",
+    "status": "unverified",
+    "entity_type": "scheduled_commercial_bank",
+    "official_domains": [
+      "axisbank.com"
+    ],
+    "known_sender_ids": [],
+    "schedule_of_charges_url": "https://www.axisbank.com/retail/loans/personal-loan/fees-and-charges",
+    "grievance_levels": [
+      {
+        "level": "customer_care",
+        "page_url": "https://www.axisbank.com/contact-us"
+      },
+      {
+        "level": "grievance_escalation",
+        "page_url": "https://www.axisbank.com/contact-us/grievance-redressal"
+      }
+    ]
+  },
+  {
+    "lender": "Kotak Mahindra Bank",
+    "aliases": [
+      "Kotak"
+    ],
+    "domains": [
+      "kotak.com"
+    ],
+    "grievance_email": null,
+    "form_url": "https://www.kotak.com/en/customer-service/grievance-redressal.html",
+    "source_url": "https://www.kotak.com/en/customer-service.html",
+    "last_verified": "2026-12-05",
+    "status": "unverified",
+    "entity_type": "scheduled_commercial_bank",
+    "official_domains": [
+      "kotak.com"
+    ],
+    "known_sender_ids": [],
+    "schedule_of_charges_url": "https://www.kotak.com/en/personal-banking/loans/personal-loan/fees-and-charges.html",
+    "grievance_levels": [
+      {
+        "level": "customer_care",
+        "page_url": "https://www.kotak.com/en/customer-service.html"
+      },
+      {
+        "level": "grievance_escalation",
+        "page_url": "https://www.kotak.com/en/customer-service/grievance-redressal.html"
+      }
+    ]
+  },
+  {
+    "lender": "IndusInd Bank",
+    "aliases": [
+      "IndusInd"
+    ],
+    "domains": [
+      "indusind.com"
+    ],
+    "grievance_email": null,
+    "form_url": "https://www.indusind.com/in/en/personal/grievance-redressal.html",
+    "source_url": "https://www.indusind.com/in/en/personal/customer-service.html",
+    "last_verified": "2026-12-05",
+    "status": "unverified",
+    "entity_type": "scheduled_commercial_bank",
+    "official_domains": [
+      "indusind.com"
+    ],
+    "known_sender_ids": [],
+    "schedule_of_charges_url": "https://www.indusind.com/in/en/personal/loans/personal-loan/fees-and-charges.html",
+    "grievance_levels": [
+      {
+        "level": "customer_care",
+        "page_url": "https://www.indusind.com/in/en/personal/customer-service.html"
+      },
+      {
+        "level": "grievance_escalation",
+        "page_url": "https://www.indusind.com/in/en/personal/grievance-redressal.html"
+      }
+    ]
+  },
+  {
+    "lender": "Bank of Baroda",
+    "aliases": [
+      "BoB"
+    ],
+    "domains": [
+      "bankofbaroda.in"
+    ],
+    "grievance_email": null,
+    "form_url": "https://www.bankofbaroda.in/contact-us/grievance-redressal",
+    "source_url": "https://www.bankofbaroda.in/contact-us",
+    "last_verified": "2026-12-05",
+    "status": "unverified",
+    "entity_type": "scheduled_commercial_bank",
+    "official_domains": [
+      "bankofbaroda.in"
+    ],
+    "known_sender_ids": [],
+    "schedule_of_charges_url": "https://www.bankofbaroda.in/personal-banking/loans/personal-loan",
+    "grievance_levels": [
+      {
+        "level": "customer_care",
+        "page_url": "https://www.bankofbaroda.in/contact-us"
+      },
+      {
+        "level": "grievance_escalation",
+        "page_url": "https://www.bankofbaroda.in/contact-us/grievance-redressal"
+      }
+    ]
+  },
+  {
+    "lender": "Punjab National Bank",
+    "aliases": [
+      "PNB"
+    ],
+    "domains": [
+      "pnbindia.in"
+    ],
+    "grievance_email": null,
+    "form_url": "https://www.pnbindia.in/grievance-redressal.html",
+    "source_url": "https://www.pnbindia.in/contact-us.html",
+    "last_verified": "2026-12-05",
+    "status": "unverified",
+    "entity_type": "scheduled_commercial_bank",
+    "official_domains": [
+      "pnbindia.in"
+    ],
+    "known_sender_ids": [],
+    "schedule_of_charges_url": "https://www.pnbindia.in/personal-loan.html",
+    "grievance_levels": [
+      {
+        "level": "customer_care",
+        "page_url": "https://www.pnbindia.in/contact-us.html"
+      },
+      {
+        "level": "grievance_escalation",
+        "page_url": "https://www.pnbindia.in/grievance-redressal.html"
+      }
+    ]
+  },
+  {
+    "lender": "Bajaj Finance",
+    "aliases": [
+      "Bajaj Finserv"
+    ],
+    "domains": [
+      "bajajfinserv.in"
+    ],
+    "grievance_email": null,
+    "form_url": "https://www.bajajfinserv.in/all-queries-grievances",
+    "source_url": "https://www.bajajfinserv.in/contact-us",
+    "last_verified": "2026-12-05",
+    "status": "unverified",
+    "entity_type": "eligible_nbfc",
+    "official_domains": [
+      "bajajfinserv.in"
+    ],
+    "known_sender_ids": [],
+    "schedule_of_charges_url": "https://www.bajajfinserv.in/personal-loan-fees-and-charges",
+    "grievance_levels": [
+      {
+        "level": "customer_care",
+        "page_url": "https://www.bajajfinserv.in/contact-us"
+      },
+      {
+        "level": "grievance_escalation",
+        "page_url": "https://www.bajajfinserv.in/all-queries-grievances"
+      }
+    ]
+  },
+  {
+    "lender": "Tata Capital",
+    "aliases": [
+      "Tata Capital Financial Services"
+    ],
+    "domains": [
+      "tatacapital.com"
+    ],
+    "grievance_email": null,
+    "form_url": "https://www.tatacapital.com/contact-us/grievance-redressal.html",
+    "source_url": "https://www.tatacapital.com/contact-us.html",
+    "last_verified": "2026-12-05",
+    "status": "unverified",
+    "entity_type": "eligible_nbfc",
+    "official_domains": [
+      "tatacapital.com"
+    ],
+    "known_sender_ids": [],
+    "schedule_of_charges_url": "https://www.tatacapital.com/personal-loan/fees-and-charges.html",
+    "grievance_levels": [
+      {
+        "level": "customer_care",
+        "page_url": "https://www.tatacapital.com/contact-us.html"
+      },
+      {
+        "level": "grievance_escalation",
+        "page_url": "https://www.tatacapital.com/contact-us/grievance-redressal.html"
+      }
+    ]
+  },
+  {
+    "lender": "IDFC FIRST Bank",
+    "aliases": [
+      "IDFC First"
+    ],
+    "domains": [
+      "idfcfirstbank.com"
+    ],
+    "grievance_email": null,
+    "form_url": "https://www.idfcfirstbank.com/support/grievance-redressal",
+    "source_url": "https://www.idfcfirstbank.com/support",
+    "last_verified": "2026-12-05",
+    "status": "unverified",
+    "entity_type": "scheduled_commercial_bank",
+    "official_domains": [
+      "idfcfirstbank.com"
+    ],
+    "known_sender_ids": [],
+    "schedule_of_charges_url": "https://www.idfcfirstbank.com/personal-banking/loans/personal-loan/fees-and-charges",
+    "grievance_levels": [
+      {
+        "level": "customer_care",
+        "page_url": "https://www.idfcfirstbank.com/support"
+      },
+      {
+        "level": "grievance_escalation",
+        "page_url": "https://www.idfcfirstbank.com/support/grievance-redressal"
+      }
+    ]
+  },
+  {
+    "lender": "Federal Bank",
+    "aliases": [
+      "Federal"
+    ],
+    "domains": [
+      "federalbank.co.in"
+    ],
+    "grievance_email": null,
+    "form_url": "https://www.federalbank.co.in/grievance-redressal",
+    "source_url": "https://www.federalbank.co.in/contact-us",
+    "last_verified": "2026-12-05",
+    "status": "unverified",
+    "entity_type": "scheduled_commercial_bank",
+    "official_domains": [
+      "federalbank.co.in"
+    ],
+    "known_sender_ids": [],
+    "schedule_of_charges_url": "https://www.federalbank.co.in/personal-loans",
+    "grievance_levels": [
+      {
+        "level": "customer_care",
+        "page_url": "https://www.federalbank.co.in/contact-us"
+      },
+      {
+        "level": "grievance_escalation",
+        "page_url": "https://www.federalbank.co.in/grievance-redressal"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+path = " ClearEMI/frontend/app/app/tickets/[id]/page.tsx\n

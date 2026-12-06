@@ -1,0 +1,40 @@
+last_verified: "2026-12-05"
+verification_status: unverified
+holidays: [] # Configure RBI/bank-observed public holidays for working-day calculations.
+regimes:
+  before_2027:
+    effective_before: "2027-01-01"
+    reporting_windows:
+      zero_liability_working_days: 3
+      limited_liability_from_working_day: 4
+      limited_liability_through_working_day: 7
+      beyond_window: "As per the bank's board-approved policy."
+    resolution_calendar_days: 90
+    temporary_credit_working_days: 10
+    temporary_credit_products: ["all"]
+    source_references:
+      - "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=11040&Mode=0"
+      - "https://www.rbi.org.in/scripts/BS_ViewMasDirections.aspx?id=12987"
+  on_or_after_2027:
+    effective_from: "2027-01-01"
+    third_party_breach_zero_liability_calendar_days: 5
+    bank_negligence_zero_liability: true
+    resolution_calendar_days: 45
+    resolution_cross_border_calendar_days: 60
+    temporary_credit_calendar_days: 5
+    temporary_credit_products: ["credit_card"]
+    compensation:
+      rate_percent: 85
+      maximum_rupees: 25000
+      eligible_gross_loss_max_rupees: 50000
+      once_in_lifetime: true
+      requirements:
+        - "Bona fide loss established under the bank's policy."
+        - "Report to the bank and National Cyber Crime Reporting Portal or helpline 1930 within five calendar days of occurrence."
+        - "Compensation is calculated on net loss after recoveries and is capped at ₹25,000."
+    source_references:
+      - "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13543&Mode=0"
+      - "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13544&Mode=0"
+      - "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13545&Mode=0"
+      - "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13547&Mode=0"
+      - "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=13546&Mode=0"

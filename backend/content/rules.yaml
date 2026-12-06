@@ -1,0 +1,50 @@
+rules:
+  - id: RBI_PENAL_CHARGES_2023
+    plain_language: "Penal charges cannot be capitalized; no interest on penal charges."
+    source_title: "RBI Circular on Penal Charges in Loan Accounts"
+    reference_number: "RBI/2023-24/53"
+    date: "2023-08-18"
+    url: "https://rbi.org.in/Scripts/NotificationUser.aspx?Id=12535"
+    last_verified: "2026-01-15"
+    applies_to: ["bank", "nbfc"]
+    status: "historical"
+
+  - id: RBI_RESPONSIBLE_CONDUCT_2025
+    plain_language: "Responsible Business Conduct and transparent penal interest practices for NBFCs."
+    source_title: "Responsible Business Conduct Directions for NBFCs"
+    reference_number: "RBI/2024-25/112"
+    date: "2025-01-10"
+    url: "https://rbi.org.in/Scripts/BS_ViewNotifications.aspx?Id=12789"
+    last_verified: "2026-02-01"
+    applies_to: ["nbfc"]
+    status: "active"
+
+  - id: RBI_RESPONSIBLE_CONDUCT_BANK_2025
+    plain_language: "Responsible Business Conduct directions for commercial banks."
+    source_title: "Responsible Business Conduct Directions for Commercial Banks"
+    reference_number: "RBI/2024-25/115"
+    date: "2025-01-12"
+    url: "https://rbi.org.in/Scripts/BS_ViewNotifications.aspx?Id=12795"
+    last_verified: "2026-02-01"
+    applies_to: ["bank"]
+    status: "needs_verification"
+
+  - id: CBIC_GST_CIRCULAR_245
+    plain_language: "Clarification on GST applicability on penal charges and late fees levied by financial institutions."
+    source_title: "CBIC GST Circular on Financial Penal Charges"
+    reference_number: "245/02/2025-GST"
+    date: "2025-01-28"
+    url: "https://cbic.gov.in/resources//htdocs-cbec/gst/circular-245-02-2025-gst.pdf"
+    last_verified: "2026-02-10"
+    applies_to: ["bank", "nbfc"]
+    status: "active"
+
+  - id: RBI_IOS_2026
+    plain_language: "Reserve Bank - Integrated Ombudsman Scheme 2026 timelines and jurisdiction for digital lending grievances."
+    source_title: "Reserve Bank - Integrated Ombudsman Scheme"
+    reference_number: "RBI/IOS/2026/01"
+    date: "2026-01-01"
+    url: "https://rbi.org.in/Scripts/RBI_IOS_2026.aspx"
+    last_verified: "2026-02-15"
+    applies_to: ["bank", "nbfc"]
+    status: "active"

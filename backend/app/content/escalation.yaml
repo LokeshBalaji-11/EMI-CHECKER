@@ -1,0 +1,43 @@
+scheme: Reserve Bank - Integrated Ombudsman Scheme, 2026
+effective_from: "2026-07-01"
+source_url: "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=153"
+last_verified: "2026-12-05"
+verification_status: unverified
+covered_entity_types:
+  - scheduled_commercial_bank
+  - small_finance_bank
+  - payments_bank
+  - regional_rural_bank
+  - local_area_bank
+  - eligible_nbfc
+categories:
+  general:
+    wait_days: 30
+    longer_timeline_may_apply: false
+  unauthorised_electronic_transaction:
+    wait_days: 30
+    longer_timeline_may_apply: true
+  chargeback:
+    wait_days: 30
+    longer_timeline_may_apply: true
+  fraud:
+    wait_days: 30
+    longer_timeline_may_apply: true
+filing_window_days: 90
+channels:
+  - type: cms
+    value: "https://cms.rbi.org.in"
+  - type: email
+    value: "crpc@rbi.org.in"
+  - type: helpline
+    value: "14448"
+requirements:
+  - "First complain to the regulated entity."
+  - "Wait 30 days, or the longer period prescribed by RBI, NPCI or the applicable payment/card network."
+  - "Address the complaint to the RBI Ombudsman; the borrower or an authorised representative must file it."
+not_maintainable:
+  - "A complaint made to the regulated entity after the applicable Limitation Act, 1963 period."
+  - "Commercial judgment, including pricing or sanction decisions."
+  - "Housing finance companies and small NBFCs outside the scheme."
+compensation: "The Ombudsman may award up to ₹30 lakh for proven consequential loss and up to ₹3 lakh for time, expenses and harassment. Compensation is not guaranteed."
+legacy_rule: "Complaints made before 1 July 2026 follow the Reserve Bank - Integrated Ombudsman Scheme, 2021."

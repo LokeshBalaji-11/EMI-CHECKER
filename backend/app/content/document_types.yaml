@@ -1,0 +1,36 @@
+document_types:
+  - id: id_card
+    label: Government ID (Aadhaar, PAN, Voter ID)
+    example: "Front/back of Aadhaar card, PAN card, or Passport"
+    allowed_types: ["image/jpeg", "image/png", "application/pdf"]
+    max_size_mb: 10
+
+  - id: bank_statement
+    label: Bank or Statement / Passbook
+    example: "PDF statement showing unauthorized EMI debit"
+    allowed_types: ["application/pdf", "image/jpeg", "image/png"]
+    max_size_mb: 15
+
+  - id: loan_agreement
+    label: Loan Agreement / Key Facts Statement
+    example: "A page showing the relevant EMI, fee, or repayment term"
+    allowed_types: ["image/jpeg", "image/png"]
+    max_size_mb: 10
+
+  - id: chat_screenshot
+    label: Chat Screenshot / Harassment Messages
+    example: "Screenshot of WhatsApp or Telegram chat showing harassment"
+    allowed_types: ["image/jpeg", "image/png"]
+    max_size_mb: 10
+
+  - id: payment_proof
+    label: Payment Receipt / Transaction Screenshot
+    example: "UPI payment success screenshot or bank transfer receipt"
+    allowed_types: ["image/jpeg", "image/png", "application/pdf"]
+    max_size_mb: 10
+
+  - id: profile_screenshot
+    label: Harasser Profile Screenshot
+    example: "Screenshot of app profile, social media account, or website"
+    allowed_types: ["image/jpeg", "image/png"]
+    max_size_mb: 10

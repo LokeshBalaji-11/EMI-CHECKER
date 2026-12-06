@@ -1,0 +1,50 @@
+[
+  {
+    "bank": "State Bank of India",
+    "aliases": ["SBI", "State Bank of India Ltd"],
+    "official_domains": ["sbi.bank.in", "sbi.co.in"],
+    "source_url": "https://sbi.bank.in/web/customer-care",
+    "last_verified": "2026-12-05",
+    "verification_status": "unverified",
+    "channels": [
+      {"type": "web", "product": "all", "value": "Use the official customer care page to find current reporting options", "source_url": "https://sbi.bank.in/web/customer-care", "last_verified": "2026-12-05"}
+    ],
+    "phishing_report_email": null,
+    "dispute_form_url": "https://sbi.bank.in/web/customer-care",
+    "grievance_escalation": ["Use SBI's official customer care page to locate its current grievance levels."],
+    "conflicts": ["Earlier notes reference sbi.co.in while SBI is migrating services to sbi.bank.in; confirm the current route on the official page."],
+    "covered_by_rbi_framework": true
+  },
+  {
+    "bank": "HDFC Bank",
+    "aliases": ["HDFC", "HDFC Bank Limited"],
+    "official_domains": ["hdfcbank.com"],
+    "source_url": "https://www.hdfcbank.com/personal/need-help/contact-us",
+    "last_verified": "2026-12-05",
+    "verification_status": "unverified",
+    "channels": [
+      {"type": "web", "product": "all", "value": "Use the official contact page to find the current fraud reporting route", "source_url": "https://www.hdfcbank.com/personal/need-help/contact-us", "last_verified": "2026-12-05"}
+    ],
+    "phishing_report_email": null,
+    "dispute_form_url": "https://www.hdfcbank.com/personal/need-help/contact-us",
+    "grievance_escalation": ["Use HDFC Bank's official grievance page to locate its current escalation levels."],
+    "conflicts": ["Earlier notes contain grievance email and URL variants; no email is included until its current publication is confirmed."],
+    "covered_by_rbi_framework": true
+  },
+  {
+    "bank": "ICICI Bank",
+    "aliases": ["ICICI", "ICICI Bank Limited"],
+    "official_domains": ["icicibank.com"],
+    "source_url": "https://www.icicibank.com/support",
+    "last_verified": "2026-12-05",
+    "verification_status": "unverified",
+    "channels": [
+      {"type": "web", "product": "all", "value": "Use the official support page to find the current fraud reporting route", "source_url": "https://www.icicibank.com/support", "last_verified": "2026-12-05"}
+    ],
+    "phishing_report_email": null,
+    "dispute_form_url": "https://www.icicibank.com/support",
+    "grievance_escalation": ["Use ICICI Bank's official grievance page to locate its current escalation levels."],
+    "conflicts": ["Earlier notes contain differing grievance URLs; use the current official support page to confirm the route."],
+    "covered_by_rbi_framework": true
+  }
+]

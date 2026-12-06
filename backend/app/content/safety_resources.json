@@ -1,0 +1,14 @@
+{
+  "general": [
+    {"name": "National Cyber Crime Reporting Portal", "contact": "https://cybercrime.gov.in", "last_verified": "2026-01-01"},
+    {"name": "Cyber Crime Helpline", "contact": "1930", "last_verified": "2026-01-01"},
+    {"name": "Tele-MANAS Mental Health Support", "contact": "14416", "last_verified": "2026-01-01"}
+  ],
+  "minor": [
+    {"name": "Childline", "contact": "1098", "last_verified": "2026-01-01"},
+    {"name": "Take It Down (NCMEC)", "contact": "https://takeitdown.ncmec.org", "last_verified": "2026-01-01"}
+  ],
+  "adult": [
+    {"name": "StopNCII.org", "contact": "https://stopncii.org", "last_verified": "2026-01-01"}
+  ]
+}

@@ -1,0 +1,68 @@
+[
+  {
+    "id": "cyber_portal_gov",
+    "name": "National Cyber Crime Reporting Portal",
+    "kind": "cyber_portal",
+    "channel": "web_form",
+    "contact": "https://cybercrime.gov.in",
+    "source_url": "https://cybercrime.gov.in",
+    "last_verified": "2026-01-01",
+    "applies_to": ["PAYMENT_FRAUD", "PHISHING_MESSAGE", "SEXTORTION", "LOAN_APP_HARASSMENT"],
+    "priority": 1
+  },
+  {
+    "id": "cyber_helpline_1930",
+    "name": "Cyber Crime Helpline",
+    "kind": "helpline",
+    "channel": "phone",
+    "contact": "1930",
+    "source_url": "https://cybercrime.gov.in",
+    "last_verified": "2026-01-01",
+    "applies_to": ["PAYMENT_FRAUD", "SEXTORTION", "PHISHING_MESSAGE"],
+    "priority": 2
+  },
+  {
+    "id": "women_helpline_181",
+    "name": "National Women Helpline",
+    "kind": "helpline",
+    "channel": "phone",
+    "contact": "181",
+    "source_url": "https://wcd.nic.in",
+    "last_verified": "2026-01-01",
+    "applies_to": ["SEXTORTION", "LOAN_APP_HARASSMENT"],
+    "priority": 2
+  },
+  {
+    "id": "bank_grievance",
+    "name": "Bank / Lender Grievance Officer",
+    "kind": "lender",
+    "channel": "email",
+    "contact": "grievance@lender.com",
+    "source_url": "https://lender.com/grievance",
+    "last_verified": "2026-01-01",
+    "applies_to": ["EMI_BOUNCE", "EXCESS_CHARGE", "PAYMENT_FRAUD", "LOAN_APP_HARASSMENT"],
+    "priority": 1
+  },
+  {
+    "id": "rbi_ombudsman",
+    "name": "RBI Ombudsman",
+    "kind": "ombudsman",
+    "channel": "web_form",
+    "contact": "https://cms.rbi.org.in",
+    "source_url": "https://rbi.org.in",
+    "last_verified": "2026-01-01",
+    "applies_to": ["EMI_BOUNCE", "EXCESS_CHARGE"],
+    "priority": 3
+  },
+  {
+    "id": "takedown_service",
+    "name": "Platform Takedown & Safety Team",
+    "kind": "takedown_service",
+    "channel": "web_form",
+    "contact": "https://platform.com/safety",
+    "source_url": "https://platform.com/safety",
+    "last_verified": "2026-01-01",
+    "applies_to": ["SEXTORTION", "PHISHING_MESSAGE"],
+    "priority": 2
+  }
+]

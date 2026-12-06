@@ -1,0 +1,155 @@
+version: "1.0"
+case_types:
+  ACCOUNT_BLOCKED:
+    title: "Account Blocked / Frozen"
+    details_to_collect:
+      - "registered mobile"
+      - "UPI ID"
+      - "last transaction IDs"
+      - "balance"
+      - "date"
+      - "screenshots"
+    questions_to_ask:
+      - "What is the reason provided by the app for the block?"
+      - "What documents or KYC verification are requested?"
+      - "What is the estimated timeline given by customer support?"
+      - "How can you withdraw the remaining balance?"
+    escalation_wait_days: 30
+    police_freeze_note: "If the account freeze is due to a police or cyber-cell request (section 42/91 CrPC or National Cyber Crime Reporting Portal block), direct communication with the merchant/app may be restricted; contact the investigating cyber police station or court referenced in your bank notification."
+    minors_policy: "For minors (age < 18): Do not collect identity documents (PAN/Aadhaar) directly. Route the grievance through a legal guardian/parent and verify guardian consent."
+    email_templates:
+      en:
+        subject: "Grievance Regarding Account Block / Freeze - Ref: {ticket_id}"
+        body: "Dear Customer Support,\n\nI am writing regarding the block/freeze on my account/wallet associated with registered mobile {mobile} and UPI ID {upi_id}.\nPlease provide the specific reason for this block, required verification documents, estimated resolution timeline, and procedure to withdraw remaining balance (Rs. {balance}).\n\nPlease let me know the ticket reference number.\n\nRegards,\n{name}"
+      te:
+        subject: "అకౌంట్ బ్లాక్ / ఫ్రీజ్ సంబంధిత ఫిర్యాదు - Ref: {ticket_id}"
+        body: "ప్రియమైన కస్టమర్ సపోర్ట్,\n\nనా రిజిస్టర్డ్ మొబైల్ {mobile} మరియు UPI ID {upi_id} కి సంబంధించిన అకౌంట్/వాలెట్ బ్లాక్/ఫ్రీజ్ గురించి వ్రాస్తున్నాను.\nదయచేసి బ్లాక్ వెనుక కారణం, అవసరమైన పత్రాలు, పరిష్కార సమయం మరియు మిగిలిన బ్యాలెన్స్ (రూ. {balance}) విత్‌డ్రా చేసుకునే విధానం తెలపండి.\n\nధన్యవాదాలు,\n{name}"
+      hi:
+        subject: "खाता ब्लॉक / फ्रीज के संबंध में शिकायत - Ref: {ticket_id}"
+        body: "प्रिय ग्राहक सहायता,\n\nमैं अपने पंजीकृत मोबाइल {mobile} और UPI ID {upi_id} से जुड़े खाते/वॉलेट के ब्लॉक/फ्रीज के संबंध में लिख रहा हूँ।\nकृपया इस ब्लॉक का विशिष्ट कारण, आवश्यक दस्तावेज, अनुमानित समयसीमा और शेष राशि (रु. {balance}) निकालने की प्रक्रिया प्रदान करें।\n\nधन्यवाद,\n{name}"
+
+  ACCOUNT_CLOSED:
+    title: "Account Closed / Terminated"
+    details_to_collect:
+      - "registered mobile"
+      - "UPI ID"
+      - "last transaction IDs"
+      - "balance"
+      - "date"
+      - "screenshots"
+    questions_to_ask:
+      - "What was the stated reason for account closure?"
+      - "Is there any pending balance to be transferred to your bank account?"
+      - "What is the procedure and timeline for final settlement?"
+    escalation_wait_days: 30
+    police_freeze_note: "If closed due to regulatory or compliance directives, request written confirmation of closure and ledger balance settlement."
+    minors_policy: "For minors (age < 18): Do not collect identity documents directly; route through guardian."
+    email_templates:
+      en:
+        subject: "Inquiry Regarding Account Closure and Balance Settlement - Ref: {ticket_id}"
+        body: "Dear Support,\n\nMy account associated with mobile {mobile} has been closed. Please confirm the reason for closure and details for refunding the remaining balance of Rs. {balance} to my linked bank account.\n\nRegards,\n{name}"
+      te:
+        subject: "అకౌంట్ మూసివేత మరియు బ్యాలెన్స్ సెటిల్‌మెంట్ - Ref: {ticket_id}"
+        body: "ప్రియమైన సపోర్ట్,\n\nనా మొబైల్ {mobile} అకౌంట్ మూసివేయబడింది. మిగిలిన బ్యాలెన్స్ రూ. {balance} సెటిల్‌మెంట్ వివరాలు తెలపండి.\n\nధన్యవాదాలు,\n{name}"
+      hi:
+        subject: "खाता बंद करने और शेष राशि के निपटान के संबंध में - Ref: {ticket_id}"
+        body: "प्रिय सहायता,\n\nमेरा खाता मोबाइल {mobile} बंद कर दिया गया है। कृपया शेष राशि रु. {balance} के निपटान की प्रक्रिया बताएं।\n\nधन्यवाद,\n{name}"
+
+  KYC_FAILURE:
+    title: "KYC Verification Failure / Rejection"
+    details_to_collect:
+      - "registered mobile"
+      - "PAN / ID type attempted"
+      - "date"
+      - "screenshots"
+    questions_to_ask:
+      - "What specific failure reason was given during KYC?"
+      - "Are video KYC or re-submission options available?"
+    escalation_wait_days: 15
+    police_freeze_note: "Ensure document details match officially issued records."
+    minors_policy: "For minors (age < 18): Minors cannot complete standalone adult KYC. Guardian verification is required."
+    email_templates:
+      en:
+        subject: "KYC Failure and Re-verification Request - Ref: {ticket_id}"
+        body: "Dear Support,\n\nMy KYC verification for mobile {mobile} was rejected. Please provide the exact rejection reason and steps to re-submit or complete video KYC.\n\nRegards,\n{name}"
+      te:
+        subject: "KYC తిరస్కరణ మరియు పునఃపరిశీలన అభ్యర్థన - Ref: {ticket_id}"
+        body: "ప్రియమైన సపోర్ట్,\n\nనా మొబైల్ {mobile} KYC తిరస్కరించబడింది. కారణం మరియు తదుపరి దశలు తెలపండి.\n\nధన్యవాదాలు,\n{name}"
+      hi:
+        subject: "KYC अस्वीकृति और पुनरावलोकन अनुरोध - Ref: {ticket_id}"
+        body: "प्रिय सहायता,\n\nमोबाइल {mobile} के लिए मेरा KYC अस्वीकृत हो गया है। कृपया कारण और प्रक्रिया बताएं।\n\nधन्यवाद,\n{name}"
+
+  DEVICE_BLOCKED:
+    title: "Device / App Access Blocked"
+    details_to_collect:
+      - "registered mobile"
+      - "device model"
+      - "date"
+      - "screenshots"
+    questions_to_ask:
+      - "Did you receive any security alert or root/jailbreak detection warning?"
+      - "Has your SIM card been changed recently?"
+    escalation_wait_days: 7
+    police_freeze_note: "Device blocks may occur due to multi-device login anomalies or security policies."
+    minors_policy: "For minors (age < 18): Route through guardian device/support."
+    email_templates:
+      en:
+        subject: "Device Access Block Inquiry - Ref: {ticket_id}"
+        body: "Dear Support,\n\nI am unable to access the app on my device ({device_model}) with mobile {mobile}. Please assist with device unlinking or security review.\n\nRegards,\n{name}"
+      te:
+        subject: "డివైస్ యాక్సెస్ బ్లాక్ విచారణ - Ref: {ticket_id}"
+        body: "ప్రియమైన సపోర్ట్,\n\nనా డివైస్ ({device_model}), మొబైల్ {mobile} లో యాప్ పనిచేయడం లేదు. సహాయం చేయండి.\n\nధన్యవాదాలు,\n{name}"
+      hi:
+        subject: "डिवाइस एक्सेस ब्लॉक पूछताछ - Ref: {ticket_id}"
+        body: "प्रिय सहायता,\n\nमोबाइल {mobile} और डिवाइस ({device_model}) पर ऐप एक्सेस नहीं हो रहा है। कृपया सहायता करें।\n\nधन्यवाद,\n{name}"
+
+  STUCK_BALANCE:
+    title: "Stuck Wallet / PPI Balance"
+    details_to_collect:
+      - "registered mobile"
+      - "UPI ID"
+      - "balance amount"
+      - "last transaction IDs"
+      - "date"
+      - "screenshots"
+    questions_to_ask:
+      - "What is the exact stuck balance amount?"
+      - "What error message appears when attempting transfer or withdrawal?"
+    escalation_wait_days: 30
+    police_freeze_note: "Unclaimed PPI balances are governed by RBI guidelines on escrow accounts."
+    minors_policy: "For minors (age < 18): Route withdrawal through guardian."
+    email_templates:
+      en:
+        subject: "Stuck Wallet Balance Withdrawal Request - Ref: {ticket_id}"
+        body: "Dear Support,\n\nAn amount of Rs. {balance} is stuck in my wallet associated with mobile {mobile} and UPI ID {upi_id}. Please facilitate transfer to my bank account.\n\nRegards,\n{name}"
+      te:
+        subject: "వాలెట్ బ్యాలెన్స్ నిలుపుదల మరియు విత్‌డ్రా అభ్యర్థన - Ref: {ticket_id}"
+        body: "ప్రియమైన సపోర్ట్,\n\nనా మొబైల్ {mobile} వాలెట్‌లో రూ. {balance} నిలిచిపోయింది. దయచేసి నా బ్యాంకు ఖాతాకు బదిలీ చేయండి.\n\nధన్యవాదాలు,\n{name}"
+      hi:
+        subject: "वॉलेट शेष राशि निकासी अनुरोध - Ref: {ticket_id}"
+        body: "प्रिय सहायता,\n\nमोबाइल {mobile} के वॉलेट में रु. {balance} फंसे हुए हैं। कृपया बैंक खाते में स्थानांतरित करें।\n\nधन्यवाद,\n{name}"
+
+  FAILED_TXN:
+    title: "Failed Transaction / Debited Not Credited"
+    details_to_collect:
+      - "registered mobile"
+      - "transaction ID / UTR"
+      - "amount"
+      - "date"
+      - "screenshots"
+    questions_to_ask:
+      - "What is the UTR / Transaction Reference Number?"
+      - "Has the beneficiary received the amount or did it bounce back?"
+    escalation_wait_days: 5
+    police_freeze_note: "Failed transactions are governed by RBI TAT timelines (T+1 for UPI, T+5 for cards)."
+    minors_policy: "For minors (age < 18): Route through guardian."
+    email_templates:
+      en:
+        subject: "Failed Transaction - Debited Not Credited - Ref: {ticket_id}"
+        body: "Dear Support,\n\nTransaction of Rs. {amount} with UTR {utr} on {date} was debited from my account associated with mobile {mobile} but not credited to the beneficiary. Please reverse or credit.\n\nRegards,\n{name}"
+      te:
+        subject: "విఫలమైన లావాదేవీ - అమౌంట్ డెబిట్ అయింది క్రెడిట్ కాలేదు - Ref: {ticket_id}"
+        body: "ప్రియమైన సపోర్ట్,\n\nతేదీ {date} న రూ. {amount} (UTR: {utr}) డెబిట్ అయింది కానీ గమ్యస్థానానికి చేరలేదు. రివర్సల్ చేయండి.\n\nధన్యవాదాలు,\n{name}"
+      hi:
+        subject: "असफल लेनदेन - राशि कट गई लेकिन क्रेडिट नहीं हुई - Ref: {ticket_id}"
+        body: "प्रिय सहायता,\n\nदिनांक {date} को रु. {amount} (UTR: {utr}) कट गए लेकिन प्राप्तकर्ता को नहीं मिले। कृपया रिफंड करें।\n\nधन्यवाद,\n{name}"

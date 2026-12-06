@@ -1,0 +1,23 @@
+version: "1.0"
+entities:
+  - entity_id: "bajaj_finance"
+    entity_name: "Bajaj Finance"
+    entity_type: "nbfc"
+    rail: "nach"
+    patterns:
+      - regex: "BAJAJ\\s*FINANCE|BAJAJFIN"
+        keywords: ["bajaj", "finance"]
+  - entity_id: "idfc_first_bank"
+    entity_name: "IDFC First Bank"
+    entity_type: "bank_lender"
+    rail: "nach"
+    patterns:
+      - regex: "IDFC\\s*FIRST|IDFC\\s*BNK|IDFCFIRST"
+        keywords: ["idfc", "first"]
+  - entity_id: "hdfc_bank"
+    entity_name: "HDFC Bank"
+    entity_type: "customer_bank"
+    rail: "standing_instruction"
+    patterns:
+      - regex: "HDFC\\s*BANK|HDFCBK"
+        keywords: ["hdfc"]

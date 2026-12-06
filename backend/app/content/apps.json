@@ -1,0 +1,129 @@
+[
+  {
+    "app": "Freecharge",
+    "aliases": ["Freecharge Payments", "Axis Freecharge"],
+    "legal_entity": "Freecharge Payment Technologies Private Limited",
+    "role": "non_bank_ppi",
+    "issuing_bank": "Axis Bank",
+    "ombudsman_covered": true,
+    "ladder": [
+      {
+        "level": "L1",
+        "label": "Customer Care",
+        "channel": "Email / App Support",
+        "value": "care@freecharge.com",
+        "source_url": "https://www.freecharge.com/support",
+        "last_verified": "2026-12-06",
+        "needs_manual_copy": false
+      },
+      {
+        "level": "L2",
+        "label": "Grievance Officer",
+        "channel": "Email",
+        "value": "grievance.officer@freecharge.com",
+        "source_url": "https://www.freecharge.com/grievance-policy",
+        "last_verified": "2026-12-06",
+        "needs_manual_copy": false
+      },
+      {
+        "level": "L3",
+        "label": "Nodal Officer",
+        "channel": "Email",
+        "value": "nodal.officer@freecharge.com",
+        "source_url": "https://www.freecharge.com/nodal-officer",
+        "last_verified": "2026-12-06",
+        "needs_manual_copy": false
+      }
+    ],
+    "notes": "Non-bank PPI issuer acquired by Axis Bank. Unverified ladder seeded."
+  },
+  {
+    "app": "Paytm",
+    "aliases": ["Paytm Payments Bank", "One97 Communications"],
+    "legal_entity": "One97 Communications Limited / Paytm Payments Services Limited",
+    "role": "bank_issued",
+    "issuing_bank": "Paytm Payments Bank Ltd / Partner Banks",
+    "ombudsman_covered": true,
+    "ladder": [
+      {
+        "level": "L1",
+        "label": "Customer Care",
+        "channel": "In-app / Helpdesk",
+        "value": "support@paytm.com",
+        "source_url": "https://paytm.com/care",
+        "last_verified": "2026-12-06",
+        "needs_manual_copy": false
+      },
+      {
+        "level": "L2",
+        "label": "Grievance Redressal",
+        "channel": "Email",
+        "value": "grievance.officer@paytm.com",
+        "source_url": "https://paytm.com/grievance-policy",
+        "last_verified": "2026-12-06",
+        "needs_manual_copy": false
+      }
+    ],
+    "notes": "Bank-issued / PPI hybrid wallet services. Unverified ladder seeded."
+  },
+  {
+    "app": "FamPay",
+    "aliases": ["PayPhi / FamApp", "Fampay"],
+    "legal_entity": "Camp Technologies Private Limited (FamApp)",
+    "role": "unknown",
+    "issuing_bank": "Find the issuer in the app's terms (partner bank PPI partnership)",
+    "ombudsman_covered": false,
+    "ladder": [
+      {
+        "level": "L1",
+        "label": "Support",
+        "channel": "In-app Support",
+        "value": "support@fampay.in",
+        "source_url": "https://fampay.in/support",
+        "last_verified": "2026-12-06",
+        "needs_manual_copy": true
+      }
+    ],
+    "notes": "Role unknown; instruction to find the issuer in the app's terms and verify partner bank backing."
+  },
+  {
+    "app": "PhonePe",
+    "aliases": ["PhonePe Wallet", "PhonePe Private Limited"],
+    "legal_entity": "PhonePe Private Limited",
+    "role": "tpap_only",
+    "issuing_bank": "Yes Bank / ICICI Bank / Axis Bank / HDFC Bank",
+    "ombudsman_covered": true,
+    "ladder": [
+      {
+        "level": "L1",
+        "label": "Support",
+        "channel": "In-app",
+        "value": "support@phonepe.com",
+        "source_url": "https://www.phonepe.com/contact-us/",
+        "last_verified": "2026-12-06",
+        "needs_manual_copy": false
+      }
+    ],
+    "notes": "Third-Party Application Provider (TPAP) operating UPI across partner banks."
+  },
+  {
+    "app": "Google Pay",
+    "aliases": ["GPay", "Google Pay India"],
+    "legal_entity": "Google India Digital Services Private Limited",
+    "role": "tpap_only",
+    "issuing_bank": "SBI / HDFC / ICICI / Axis Bank",
+    "ombudsman_covered": true,
+    "ladder": [
+      {
+        "level": "L1",
+        "label": "Help",
+        "channel": "In-app",
+        "value": "googlepay-support@google.com",
+        "source_url": "https://support.google.com/pay_india",
+        "last_verified": "2026-12-06",
+        "needs_manual_copy": false
+      }
+    ],
+    "notes": "TPAP UPI app."
+  }
+]

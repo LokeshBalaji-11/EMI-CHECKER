@@ -1,0 +1,5426 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "backend",
+    "version": "0.1.0"
+  },
+  "paths": {
+    "/health": {
+      "get": {
+        "summary": "Health",
+        "operationId": "health_health_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object",
+                  "title": "Response Health Health Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/version": {
+      "get": {
+        "summary": "Version",
+        "operationId": "version_v1_version_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": {
+                    "type": "string"
+                  },
+                  "type": "object",
+                  "title": "Response Version V1 Version Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/extract/statement": {
+      "post": {
+        "summary": "Extract Statement",
+        "operationId": "extract_statement_v1_extract_statement_post",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_extract_statement_v1_extract_statement_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/Statement"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/extract/sms": {
+      "post": {
+        "summary": "Extract Sms",
+        "operationId": "extract_sms_v1_extract_sms_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SmsRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SmsAlert"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/audit/closed-loan": {
+      "post": {
+        "summary": "Audit Closed Loan",
+        "operationId": "audit_closed_loan_v1_audit_closed_loan_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ClosedLoanAuditRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClosedLoanAuditResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/generators/authorisation": {
+      "post": {
+        "summary": "Generate Authorisation",
+        "operationId": "generate_authorisation_v1_generators_authorisation_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GeneratorRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AuthorisationLetterResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/generators/document-request": {
+      "post": {
+        "summary": "Generate Document Request",
+        "operationId": "generate_document_request_v1_generators_document_request_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GeneratorRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/DocumentRequestEmailResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/generators/closure-checklist": {
+      "post": {
+        "summary": "Generate Closure Checklist",
+        "operationId": "generate_closure_checklist_v1_generators_closure_checklist_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/GeneratorRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClosureChecklistResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/verify": {
+      "post": {
+        "summary": "Verify Transaction",
+        "operationId": "verify_transaction_v1_verify_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/VerifyRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VerifyResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/evidence/score": {
+      "post": {
+        "summary": "Score Evidence",
+        "operationId": "score_evidence_v1_evidence_score_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EvidenceScoreRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ScoreBreakdown"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/fraud/payment-proof": {
+      "post": {
+        "summary": "Fraud Payment Proof",
+        "operationId": "fraud_payment_proof_v1_fraud_payment_proof_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/PaymentProofRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FraudCheckResult"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/fraud/message": {
+      "post": {
+        "summary": "Fraud Message",
+        "operationId": "fraud_message_v1_fraud_message_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MessageFraudRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FraudCheckResult"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/fraud/timeline": {
+      "post": {
+        "summary": "Fraud Protection Timeline",
+        "operationId": "fraud_protection_timeline_v1_fraud_timeline_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FraudTimelineRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "type": "object",
+                  "title": "Response Fraud Protection Timeline V1 Fraud Timeline Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/fraud/playbook": {
+      "get": {
+        "summary": "Fraud Playbook",
+        "operationId": "fraud_playbook_v1_fraud_playbook_get",
+        "parameters": [
+          {
+            "name": "bank",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Bank"
+            }
+          },
+          {
+            "name": "product",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Product"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FraudPlaybookResult"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/explain": {
+      "post": {
+        "summary": "Explain Statement",
+        "operationId": "explain_statement_v1_explain_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ExplainRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ExplainResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/complaint/draft": {
+      "post": {
+        "summary": "Draft Complaint",
+        "operationId": "draft_complaint_v1_complaint_draft_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ComplaintDraftRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ComplaintDraftResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/reply/classify": {
+      "post": {
+        "summary": "Classify Reply",
+        "operationId": "classify_reply_v1_reply_classify_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ReplyClassifyRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ReplyClassifyResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/contact/resolve": {
+      "post": {
+        "summary": "Resolve Contact",
+        "operationId": "resolve_contact_v1_contact_resolve_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ContactResolveRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/GrievanceContactResult"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/escalation/compose": {
+      "post": {
+        "summary": "Compose Escalation",
+        "operationId": "compose_escalation_v1_escalation_compose_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EscalationPrefillRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EscalationPrefillResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/escalation": {
+      "get": {
+        "summary": "Escalation Rules",
+        "operationId": "escalation_rules_v1_escalation_get",
+        "parameters": [
+          {
+            "name": "entity_type",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Entity Type"
+            }
+          },
+          {
+            "name": "category",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "type": "string",
+              "default": "general",
+              "title": "Category"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "additionalProperties": true,
+                  "title": "Response Escalation Rules V1 Escalation Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/shield/analyze": {
+      "post": {
+        "summary": "Shield Analyze",
+        "operationId": "shield_analyze_v1_shield_analyze_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ShieldAnalyzeRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ShieldAnalyzeResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/evidence/pack": {
+      "post": {
+        "summary": "Evidence Pack",
+        "operationId": "evidence_pack_v1_evidence_pack_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EvidencePackRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/email/compose": {
+      "post": {
+        "summary": "Email Compose",
+        "operationId": "email_compose_v1_email_compose_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/EmailComposeRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/EmailComposeResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/fields/check": {
+      "post": {
+        "summary": "Check Fields",
+        "operationId": "check_fields_v1_fields_check_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/FieldCheckRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/FieldCheckResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/voice/transcribe": {
+      "post": {
+        "summary": "Voice Transcribe",
+        "operationId": "voice_transcribe_v1_voice_transcribe_post",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_voice_transcribe_v1_voice_transcribe_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/TranscribeResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/voice/speak": {
+      "post": {
+        "summary": "Voice Speak",
+        "operationId": "voice_speak_v1_voice_speak_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/SpeakRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/SpeakResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/voice/turn": {
+      "post": {
+        "summary": "Voice Turn",
+        "operationId": "voice_turn_v1_voice_turn_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/VoiceTurnRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/VoiceTurnResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/abuse/report": {
+      "post": {
+        "summary": "Report Abuse",
+        "operationId": "report_abuse_v1_abuse_report_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/AbuseReportRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "201": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "type": "object",
+                  "title": "Response Report Abuse V1 Abuse Report Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/reminders/ics": {
+      "post": {
+        "summary": "Reminders Ics",
+        "operationId": "reminders_ics_v1_reminders_ics_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/IcsReminderRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {}
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/demo/scenarios": {
+      "get": {
+        "summary": "Demo Scenarios",
+        "operationId": "demo_scenarios_v1_demo_scenarios_get",
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "additionalProperties": true,
+                  "type": "object",
+                  "title": "Response Demo Scenarios V1 Demo Scenarios Get"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/mandates/guidance": {
+      "post": {
+        "summary": "Mandate Guidance",
+        "operationId": "mandate_guidance_v1_mandates_guidance_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/MandateGuidanceRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/MandateGuidanceResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/debits/detect": {
+      "post": {
+        "summary": "Detect Debits",
+        "operationId": "detect_debits_v1_debits_detect_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/DebitDetectRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "items": {
+                    "$ref": "#/components/schemas/DebitGroupResult"
+                  },
+                  "type": "array",
+                  "title": "Response Detect Debits V1 Debits Detect Post"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/apps/search": {
+      "get": {
+        "summary": "Search Apps",
+        "operationId": "search_apps_v1_apps_search_get",
+        "parameters": [
+          {
+            "name": "q",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Q"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "$ref": "#/components/schemas/AppEntity"
+                  },
+                  "title": "Response Search Apps V1 Apps Search Get"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/apps/{app_id}/ladder": {
+      "get": {
+        "summary": "Get App Ladder",
+        "operationId": "get_app_ladder_v1_apps__app_id__ladder_get",
+        "parameters": [
+          {
+            "name": "app_id",
+            "in": "path",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "App Id"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AppEntity"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/blocks/plan": {
+      "post": {
+        "summary": "Block Plan",
+        "operationId": "block_plan_v1_blocks_plan_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/BlockPlanRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/BlockPlanResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/attachments/prepare": {
+      "post": {
+        "summary": "Prepare Attachment",
+        "operationId": "prepare_attachment_v1_attachments_prepare_post",
+        "requestBody": {
+          "content": {
+            "multipart/form-data": {
+              "schema": {
+                "$ref": "#/components/schemas/Body_prepare_attachment_v1_attachments_prepare_post"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/AttachmentPrepareResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/classify": {
+      "post": {
+        "summary": "Classify Case Endpoint",
+        "operationId": "classify_case_endpoint_v1_classify_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ClassifyRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClassifyResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/case/classify": {
+      "post": {
+        "summary": "Classify Case Endpoint",
+        "operationId": "classify_case_endpoint_v1_case_classify_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/ClassifyRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ClassifyResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/case/route": {
+      "get": {
+        "summary": "Route Case Endpoint",
+        "operationId": "route_case_endpoint_v1_case_route_get",
+        "parameters": [
+          {
+            "name": "case_type",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Case Type"
+            }
+          },
+          {
+            "name": "lender",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Lender"
+            }
+          },
+          {
+            "name": "app",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "App"
+            }
+          },
+          {
+            "name": "paid",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Paid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RoutePlanResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/route": {
+      "get": {
+        "summary": "Route Case Endpoint",
+        "operationId": "route_case_endpoint_v1_route_get",
+        "parameters": [
+          {
+            "name": "case_type",
+            "in": "query",
+            "required": true,
+            "schema": {
+              "type": "string",
+              "title": "Case Type"
+            }
+          },
+          {
+            "name": "lender",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Lender"
+            }
+          },
+          {
+            "name": "app",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "App"
+            }
+          },
+          {
+            "name": "paid",
+            "in": "query",
+            "required": false,
+            "schema": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ],
+              "title": "Paid"
+            }
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/RoutePlanResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/tickets/guidance": {
+      "post": {
+        "tags": [
+          "stateless-tickets"
+        ],
+        "summary": "Get Stateless Guidance",
+        "operationId": "get_stateless_guidance_v1_tickets_guidance_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StatelessGuidanceRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StatelessGuidanceResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "/v1/tickets/ingest-reply": {
+      "post": {
+        "tags": [
+          "stateless-tickets"
+        ],
+        "summary": "Ingest Stateless Reply",
+        "operationId": "ingest_stateless_reply_v1_tickets_ingest_reply_post",
+        "requestBody": {
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/StatelessReplyIngestRequest"
+              }
+            }
+          },
+          "required": true
+        },
+        "responses": {
+          "200": {
+            "description": "Successful Response",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/StatelessReplyIngestResponse"
+                }
+              }
+            }
+          },
+          "422": {
+            "description": "Validation Error",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/HTTPValidationError"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "schemas": {
+      "AbuseReportRequest": {
+        "properties": {
+          "ticket_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ticket Id"
+          },
+          "lender_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Lender Name"
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Reason"
+          },
+          "details": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Details"
+          }
+        },
+        "type": "object",
+        "required": [
+          "reason"
+        ],
+        "title": "AbuseReportRequest"
+      },
+      "AppEntity": {
+        "properties": {
+          "id": {
+            "type": "string",
+            "title": "Id"
+          },
+          "app": {
+            "type": "string",
+            "title": "App"
+          },
+          "aliases": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Aliases"
+          },
+          "legal_entity": {
+            "type": "string",
+            "title": "Legal Entity"
+          },
+          "role": {
+            "type": "string",
+            "title": "Role"
+          },
+          "issuing_bank": {
+            "type": "string",
+            "title": "Issuing Bank"
+          },
+          "ombudsman_covered": {
+            "type": "boolean",
+            "title": "Ombudsman Covered"
+          },
+          "ladder": {
+            "items": {
+              "$ref": "#/components/schemas/AppLadderItem"
+            },
+            "type": "array",
+            "title": "Ladder"
+          },
+          "notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Notes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "id",
+          "app",
+          "legal_entity",
+          "role",
+          "issuing_bank",
+          "ombudsman_covered"
+        ],
+        "title": "AppEntity"
+      },
+      "AppLadderItem": {
+        "properties": {
+          "level": {
+            "type": "string",
+            "title": "Level"
+          },
+          "label": {
+            "type": "string",
+            "title": "Label"
+          },
+          "channel": {
+            "type": "string",
+            "title": "Channel"
+          },
+          "value": {
+            "type": "string",
+            "title": "Value"
+          },
+          "source_url": {
+            "type": "string",
+            "title": "Source Url"
+          },
+          "last_verified": {
+            "type": "string",
+            "title": "Last Verified"
+          },
+          "needs_manual_copy": {
+            "type": "boolean",
+            "title": "Needs Manual Copy",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "level",
+          "label",
+          "channel",
+          "value",
+          "source_url",
+          "last_verified"
+        ],
+        "title": "AppLadderItem"
+      },
+      "AttachmentPrepareResponse": {
+        "properties": {
+          "filename": {
+            "type": "string",
+            "title": "Filename"
+          },
+          "content_type": {
+            "type": "string",
+            "title": "Content Type"
+          },
+          "size_bytes": {
+            "type": "integer",
+            "title": "Size Bytes"
+          },
+          "masked_items": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Masked Items"
+          },
+          "preview_summary": {
+            "type": "string",
+            "title": "Preview Summary"
+          },
+          "policy_warnings": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Policy Warnings",
+            "default": []
+          }
+        },
+        "type": "object",
+        "required": [
+          "filename",
+          "content_type",
+          "size_bytes",
+          "masked_items",
+          "preview_summary"
+        ],
+        "title": "AttachmentPrepareResponse"
+      },
+      "AuthorisationLetterResponse": {
+        "properties": {
+          "language": {
+            "type": "string",
+            "title": "Language"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "content": {
+            "type": "string",
+            "title": "Content"
+          },
+          "id_copy_checklist": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Id Copy Checklist"
+          }
+        },
+        "type": "object",
+        "required": [
+          "language",
+          "title",
+          "content",
+          "id_copy_checklist"
+        ],
+        "title": "AuthorisationLetterResponse"
+      },
+      "BankChannel": {
+        "properties": {
+          "type": {
+            "type": "string",
+            "enum": [
+              "phone",
+              "app",
+              "web",
+              "sms",
+              "email",
+              "branch"
+            ],
+            "title": "Type"
+          },
+          "product": {
+            "type": "string",
+            "title": "Product"
+          },
+          "value": {
+            "type": "string",
+            "title": "Value"
+          },
+          "source_url": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Source Url"
+          },
+          "last_verified": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Last Verified"
+          }
+        },
+        "type": "object",
+        "required": [
+          "type",
+          "product",
+          "value",
+          "source_url",
+          "last_verified"
+        ],
+        "title": "BankChannel"
+      },
+      "BlockPlanRequest": {
+        "properties": {
+          "app_id": {
+            "type": "string",
+            "title": "App Id"
+          },
+          "case_type": {
+            "type": "string",
+            "title": "Case Type"
+          },
+          "age_group": {
+            "type": "string",
+            "title": "Age Group",
+            "default": "adult"
+          }
+        },
+        "type": "object",
+        "required": [
+          "app_id",
+          "case_type"
+        ],
+        "title": "BlockPlanRequest"
+      },
+      "BlockPlanResponse": {
+        "properties": {
+          "app_id": {
+            "type": "string",
+            "title": "App Id"
+          },
+          "app_name": {
+            "type": "string",
+            "title": "App Name"
+          },
+          "case_type": {
+            "type": "string",
+            "title": "Case Type"
+          },
+          "role": {
+            "type": "string",
+            "title": "Role"
+          },
+          "ombudsman_covered": {
+            "type": "boolean",
+            "title": "Ombudsman Covered"
+          },
+          "is_minor": {
+            "type": "boolean",
+            "title": "Is Minor"
+          },
+          "details_to_collect": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Details To Collect"
+          },
+          "questions_to_ask": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Questions To Ask"
+          },
+          "police_freeze_note": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Police Freeze Note"
+          },
+          "minors_policy": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Minors Policy"
+          },
+          "steps": {
+            "items": {
+              "$ref": "#/components/schemas/BlockPlanStep"
+            },
+            "type": "array",
+            "title": "Steps"
+          },
+          "email_templates": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Email Templates"
+          }
+        },
+        "type": "object",
+        "required": [
+          "app_id",
+          "app_name",
+          "case_type",
+          "role",
+          "ombudsman_covered",
+          "is_minor"
+        ],
+        "title": "BlockPlanResponse"
+      },
+      "BlockPlanStep": {
+        "properties": {
+          "step_number": {
+            "type": "integer",
+            "title": "Step Number"
+          },
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "channel": {
+            "type": "string",
+            "title": "Channel"
+          },
+          "target_value": {
+            "type": "string",
+            "title": "Target Value"
+          },
+          "source_url": {
+            "type": "string",
+            "title": "Source Url"
+          },
+          "escalation_days": {
+            "type": "integer",
+            "title": "Escalation Days"
+          },
+          "notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Notes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "step_number",
+          "title",
+          "channel",
+          "target_value",
+          "source_url",
+          "escalation_days"
+        ],
+        "title": "BlockPlanStep"
+      },
+      "Body_extract_statement_v1_extract_statement_post": {
+        "properties": {
+          "file": {
+            "type": "string",
+            "contentMediaType": "application/octet-stream",
+            "title": "File"
+          }
+        },
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "title": "Body_extract_statement_v1_extract_statement_post"
+      },
+      "Body_prepare_attachment_v1_attachments_prepare_post": {
+        "properties": {
+          "file": {
+            "type": "string",
+            "contentMediaType": "application/octet-stream",
+            "title": "File"
+          },
+          "doc_type_id": {
+            "type": "string",
+            "title": "Doc Type Id"
+          },
+          "case_type": {
+            "type": "string",
+            "title": "Case Type"
+          },
+          "age_group": {
+            "type": "string",
+            "title": "Age Group",
+            "default": "adult"
+          },
+          "confirm_no_intimate": {
+            "type": "boolean",
+            "title": "Confirm No Intimate",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "file",
+          "doc_type_id",
+          "case_type"
+        ],
+        "title": "Body_prepare_attachment_v1_attachments_prepare_post"
+      },
+      "Body_voice_transcribe_v1_voice_transcribe_post": {
+        "properties": {
+          "file": {
+            "type": "string",
+            "contentMediaType": "application/octet-stream",
+            "title": "File"
+          }
+        },
+        "type": "object",
+        "required": [
+          "file"
+        ],
+        "title": "Body_voice_transcribe_v1_voice_transcribe_post"
+      },
+      "ChargeFinding": {
+        "properties": {
+          "charge_id": {
+            "type": "string",
+            "title": "Charge Id"
+          },
+          "date": {
+            "type": "string",
+            "format": "date",
+            "title": "Date"
+          },
+          "description": {
+            "type": "string",
+            "title": "Description"
+          },
+          "amount_charged": {
+            "type": "number",
+            "title": "Amount Charged"
+          },
+          "disputable_amount_min": {
+            "type": "number",
+            "title": "Disputable Amount Min"
+          },
+          "disputable_amount_max": {
+            "type": "number",
+            "title": "Disputable Amount Max"
+          },
+          "confidence": {
+            "type": "string",
+            "title": "Confidence"
+          },
+          "evidence_tier": {
+            "type": "integer",
+            "title": "Evidence Tier"
+          },
+          "reason_code_category": {
+            "type": "string",
+            "title": "Reason Code Category"
+          },
+          "reason_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason Code"
+          },
+          "is_legitimate": {
+            "type": "boolean",
+            "title": "Is Legitimate"
+          },
+          "findings_details": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Findings Details"
+          },
+          "cbic_circular_cited": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cbic Circular Cited"
+          },
+          "regime": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Regime"
+          },
+          "limitation_flag": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Limitation Flag"
+          },
+          "charged_by": {
+            "type": "string",
+            "title": "Charged By",
+            "default": "lender"
+          },
+          "evidence_source": {
+            "type": "string",
+            "title": "Evidence Source",
+            "default": "lender_statement"
+          },
+          "complaint_target": {
+            "type": "string",
+            "title": "Complaint Target",
+            "default": "lender"
+          },
+          "requires_two_complaints": {
+            "type": "boolean",
+            "title": "Requires Two Complaints",
+            "default": false
+          },
+          "repeated_presentation_count": {
+            "type": "integer",
+            "title": "Repeated Presentation Count",
+            "default": 1
+          },
+          "no_visit_alternatives": {
+            "items": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "type": "object"
+            },
+            "type": "array",
+            "title": "No Visit Alternatives"
+          },
+          "visit_required": {
+            "type": "boolean",
+            "title": "Visit Required",
+            "default": false
+          },
+          "printable_letter_available": {
+            "type": "boolean",
+            "title": "Printable Letter Available",
+            "default": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "charge_id",
+          "date",
+          "description",
+          "amount_charged",
+          "disputable_amount_min",
+          "disputable_amount_max",
+          "confidence",
+          "evidence_tier",
+          "reason_code_category",
+          "is_legitimate"
+        ],
+        "title": "ChargeFinding"
+      },
+      "ClassifyRequest": {
+        "properties": {
+          "description": {
+            "type": "string",
+            "title": "Description"
+          }
+        },
+        "type": "object",
+        "required": [
+          "description"
+        ],
+        "title": "ClassifyRequest"
+      },
+      "ClassifyResponse": {
+        "properties": {
+          "case_type": {
+            "type": "string",
+            "title": "Case Type"
+          },
+          "confidence": {
+            "type": "number",
+            "title": "Confidence"
+          },
+          "follow_up_questions": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Follow Up Questions"
+          }
+        },
+        "type": "object",
+        "required": [
+          "case_type",
+          "confidence"
+        ],
+        "title": "ClassifyResponse"
+      },
+      "ClosedLoanAuditRequest": {
+        "properties": {
+          "loan": {
+            "$ref": "#/components/schemas/LoanMetadata"
+          },
+          "statement_lines": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Statement Lines"
+          },
+          "bank_statement_lines": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Bank Statement Lines"
+          },
+          "limitation_cutoff_days": {
+            "type": "integer",
+            "title": "Limitation Cutoff Days",
+            "default": 1095
+          },
+          "date_regimes": {
+            "anyOf": [
+              {
+                "items": {
+                  "additionalProperties": true,
+                  "type": "object"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Date Regimes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loan"
+        ],
+        "title": "ClosedLoanAuditRequest"
+      },
+      "ClosedLoanAuditResponse": {
+        "properties": {
+          "lender": {
+            "type": "string",
+            "title": "Lender"
+          },
+          "product": {
+            "type": "string",
+            "title": "Product"
+          },
+          "total_charges_audited": {
+            "type": "integer",
+            "title": "Total Charges Audited"
+          },
+          "total_disputable_min": {
+            "type": "number",
+            "title": "Total Disputable Min"
+          },
+          "total_disputable_max": {
+            "type": "number",
+            "title": "Total Disputable Max"
+          },
+          "total_legitimate_amount": {
+            "type": "number",
+            "title": "Total Legitimate Amount"
+          },
+          "findings": {
+            "items": {
+              "$ref": "#/components/schemas/ChargeFinding"
+            },
+            "type": "array",
+            "title": "Findings"
+          },
+          "limitation_warning": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Limitation Warning"
+          },
+          "arithmetic_used_llm": {
+            "type": "boolean",
+            "title": "Arithmetic Used Llm",
+            "default": false
+          },
+          "two_complaint_cases": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Two Complaint Cases"
+          }
+        },
+        "type": "object",
+        "required": [
+          "lender",
+          "product",
+          "total_charges_audited",
+          "total_disputable_min",
+          "total_disputable_max",
+          "total_legitimate_amount"
+        ],
+        "title": "ClosedLoanAuditResponse"
+      },
+      "ClosureChecklistResponse": {
+        "properties": {
+          "language": {
+            "type": "string",
+            "title": "Language"
+          },
+          "lender_name": {
+            "type": "string",
+            "title": "Lender Name"
+          },
+          "loan_account_number_masked": {
+            "type": "string",
+            "title": "Loan Account Number Masked"
+          },
+          "checklist": {
+            "items": {
+              "$ref": "#/components/schemas/ClosureItem"
+            },
+            "type": "array",
+            "title": "Checklist"
+          },
+          "reminder_note": {
+            "type": "string",
+            "title": "Reminder Note"
+          }
+        },
+        "type": "object",
+        "required": [
+          "language",
+          "lender_name",
+          "loan_account_number_masked",
+          "checklist",
+          "reminder_note"
+        ],
+        "title": "ClosureChecklistResponse"
+      },
+      "ClosureItem": {
+        "properties": {
+          "item": {
+            "type": "string",
+            "title": "Item"
+          },
+          "verified": {
+            "type": "boolean",
+            "title": "Verified"
+          },
+          "status_note": {
+            "type": "string",
+            "title": "Status Note"
+          }
+        },
+        "type": "object",
+        "required": [
+          "item",
+          "verified",
+          "status_note"
+        ],
+        "title": "ClosureItem"
+      },
+      "ComplaintDraftRequest": {
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "title": "Verdict"
+          },
+          "bank_name": {
+            "type": "string",
+            "title": "Bank Name"
+          },
+          "account_masked": {
+            "type": "string",
+            "title": "Account Masked"
+          },
+          "disputed_amount": {
+            "type": "number",
+            "title": "Disputed Amount"
+          },
+          "reasons": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Reasons"
+          }
+        },
+        "type": "object",
+        "required": [
+          "verdict",
+          "bank_name",
+          "account_masked",
+          "disputed_amount",
+          "reasons"
+        ],
+        "title": "ComplaintDraftRequest"
+      },
+      "ComplaintDraftResponse": {
+        "properties": {
+          "subject": {
+            "type": "string",
+            "title": "Subject"
+          },
+          "body": {
+            "type": "string",
+            "title": "Body"
+          },
+          "recipient": {
+            "type": "string",
+            "title": "Recipient"
+          }
+        },
+        "type": "object",
+        "required": [
+          "subject",
+          "body",
+          "recipient"
+        ],
+        "title": "ComplaintDraftResponse"
+      },
+      "ContactResolveRequest": {
+        "properties": {
+          "lender_name": {
+            "type": "string",
+            "title": "Lender Name"
+          }
+        },
+        "type": "object",
+        "required": [
+          "lender_name"
+        ],
+        "title": "ContactResolveRequest"
+      },
+      "DebitDetectRequest": {
+        "properties": {
+          "lines": {
+            "items": {
+              "$ref": "#/components/schemas/app__models__debits__StatementLine"
+            },
+            "type": "array",
+            "title": "Lines"
+          }
+        },
+        "type": "object",
+        "required": [
+          "lines"
+        ],
+        "title": "DebitDetectRequest"
+      },
+      "DebitGroupResult": {
+        "properties": {
+          "entity_id": {
+            "type": "string",
+            "title": "Entity Id"
+          },
+          "entity_name": {
+            "type": "string",
+            "title": "Entity Name"
+          },
+          "entity_type": {
+            "type": "string",
+            "title": "Entity Type"
+          },
+          "rail": {
+            "type": "string",
+            "title": "Rail"
+          },
+          "amount_pattern": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Amount Pattern"
+          },
+          "frequency": {
+            "type": "string",
+            "title": "Frequency",
+            "default": "monthly"
+          },
+          "last_debit_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Last Debit Date"
+          },
+          "masked_mandate_reference": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Masked Mandate Reference"
+          },
+          "flags": {
+            "additionalProperties": {
+              "type": "boolean"
+            },
+            "type": "object",
+            "title": "Flags"
+          },
+          "lender_profile_linked": {
+            "type": "boolean",
+            "title": "Lender Profile Linked",
+            "default": false
+          },
+          "profile_details": {
+            "anyOf": [
+              {
+                "additionalProperties": true,
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Profile Details"
+          }
+        },
+        "type": "object",
+        "required": [
+          "entity_id",
+          "entity_name",
+          "entity_type",
+          "rail",
+          "last_debit_date"
+        ],
+        "title": "DebitGroupResult"
+      },
+      "DocumentRequestEmailResponse": {
+        "properties": {
+          "language": {
+            "type": "string",
+            "title": "Language"
+          },
+          "recipient": {
+            "type": "string",
+            "title": "Recipient"
+          },
+          "subject": {
+            "type": "string",
+            "title": "Subject"
+          },
+          "body": {
+            "type": "string",
+            "title": "Body"
+          },
+          "requested_items": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Requested Items"
+          }
+        },
+        "type": "object",
+        "required": [
+          "language",
+          "recipient",
+          "subject",
+          "body",
+          "requested_items"
+        ],
+        "title": "DocumentRequestEmailResponse"
+      },
+      "EmailComposeRequest": {
+        "properties": {
+          "to_email": {
+            "type": "string",
+            "pattern": "(?i)^[a-z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?(?:\\.[a-z0-9](?:[a-z0-9-]{0,61}[a-z0-9])?)+$",
+            "title": "To Email",
+            "description": "Recipient email address"
+          },
+          "lender_name": {
+            "type": "string",
+            "title": "Lender Name",
+            "description": "Lender name",
+            "default": "Test Bank"
+          },
+          "contact_source_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Contact Source Url"
+          },
+          "contact_source_checked": {
+            "type": "boolean",
+            "title": "Contact Source Checked",
+            "default": false
+          },
+          "manual_contact": {
+            "type": "boolean",
+            "title": "Manual Contact",
+            "default": false
+          },
+          "recipient_name": {
+            "type": "string",
+            "title": "Recipient Name"
+          },
+          "subject": {
+            "type": "string",
+            "title": "Subject"
+          },
+          "body": {
+            "type": "string",
+            "title": "Body"
+          },
+          "pdf_attachment_bytes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Pdf Attachment Bytes",
+            "description": "Base64 encoded PDF bytes"
+          },
+          "evidence_grade": {
+            "type": "string",
+            "title": "Evidence Grade",
+            "description": "Evidence grade: Insufficient, Weak, Moderate, Strong",
+            "default": "Moderate"
+          },
+          "attestation_true": {
+            "type": "boolean",
+            "title": "Attestation True",
+            "description": "I confirm this information is true",
+            "default": false
+          },
+          "ticket_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ticket Id"
+          },
+          "in_reply_to": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "In Reply To"
+          },
+          "references": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "References"
+          }
+        },
+        "type": "object",
+        "required": [
+          "to_email",
+          "recipient_name",
+          "subject",
+          "body"
+        ],
+        "title": "EmailComposeRequest"
+      },
+      "EmailComposeResponse": {
+        "properties": {
+          "to": {
+            "type": "string",
+            "title": "To"
+          },
+          "subject": {
+            "type": "string",
+            "title": "Subject"
+          },
+          "body": {
+            "type": "string",
+            "title": "Body"
+          },
+          "raw_mime_base64url": {
+            "type": "string",
+            "title": "Raw Mime Base64Url"
+          },
+          "gmail_compose_url": {
+            "type": "string",
+            "title": "Gmail Compose Url"
+          },
+          "mailto_link": {
+            "type": "string",
+            "title": "Mailto Link"
+          }
+        },
+        "type": "object",
+        "required": [
+          "to",
+          "subject",
+          "body",
+          "raw_mime_base64url",
+          "gmail_compose_url",
+          "mailto_link"
+        ],
+        "title": "EmailComposeResponse"
+      },
+      "EscalationPrefillRequest": {
+        "properties": {
+          "lender_name": {
+            "type": "string",
+            "title": "Lender Name"
+          },
+          "ticket_id": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ticket Id"
+          },
+          "disputed_amount": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Disputed Amount",
+            "default": "0"
+          },
+          "issue_description": {
+            "type": "string",
+            "title": "Issue Description",
+            "default": ""
+          }
+        },
+        "type": "object",
+        "required": [
+          "lender_name"
+        ],
+        "title": "EscalationPrefillRequest"
+      },
+      "EscalationPrefillResponse": {
+        "properties": {
+          "ombudsman_portal_url": {
+            "type": "string",
+            "title": "Ombudsman Portal Url",
+            "default": "https://cms.rbi.org.in"
+          },
+          "ombudsman_email": {
+            "type": "string",
+            "title": "Ombudsman Email",
+            "default": "crpc@rbi.org.in"
+          },
+          "prefilled_subject": {
+            "type": "string",
+            "title": "Prefilled Subject"
+          },
+          "prefilled_body": {
+            "type": "string",
+            "title": "Prefilled Body"
+          },
+          "wait_period_days": {
+            "type": "integer",
+            "title": "Wait Period Days",
+            "default": 30
+          },
+          "filing_window_days": {
+            "type": "integer",
+            "title": "Filing Window Days",
+            "default": 90
+          },
+          "note": {
+            "type": "string",
+            "title": "Note",
+            "default": "File with the RBI Ombudsman within 90 days of the applicable deadline or the entity's last communication, whichever is later."
+          },
+          "source_url": {
+            "type": "string",
+            "title": "Source Url",
+            "default": "https://www.rbi.org.in/Scripts/FAQDisplay.aspx?Id=153"
+          },
+          "last_verified": {
+            "type": "string",
+            "title": "Last Verified",
+            "default": "2026-12-05"
+          }
+        },
+        "type": "object",
+        "required": [
+          "prefilled_subject",
+          "prefilled_body"
+        ],
+        "title": "EscalationPrefillResponse"
+      },
+      "EvidencePackRequest": {
+        "properties": {
+          "statement": {
+            "$ref": "#/components/schemas/Statement"
+          },
+          "verification": {
+            "$ref": "#/components/schemas/VerifyResponse"
+          },
+          "score": {
+            "$ref": "#/components/schemas/ScoreBreakdown"
+          },
+          "scheduled_emi": {
+            "type": "number",
+            "title": "Scheduled Emi",
+            "default": 5000.0
+          },
+          "account_balance": {
+            "type": "number",
+            "title": "Account Balance",
+            "default": 12000.0
+          },
+          "disputed_charge": {
+            "type": "number",
+            "title": "Disputed Charge",
+            "default": 590.0
+          },
+          "institution_type": {
+            "type": "string",
+            "title": "Institution Type",
+            "default": "nbfc"
+          }
+        },
+        "type": "object",
+        "required": [
+          "statement",
+          "verification",
+          "score"
+        ],
+        "title": "EvidencePackRequest"
+      },
+      "EvidenceScoreRequest": {
+        "properties": {
+          "statement": {
+            "anyOf": [
+              {
+                "$ref": "#/components/schemas/Statement"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          },
+          "sms_alerts": {
+            "items": {
+              "$ref": "#/components/schemas/SmsAlert"
+            },
+            "type": "array",
+            "title": "Sms Alerts"
+          },
+          "has_payment_proof": {
+            "type": "boolean",
+            "title": "Has Payment Proof",
+            "default": false
+          },
+          "has_lender_acknowledgment": {
+            "type": "boolean",
+            "title": "Has Lender Acknowledgment",
+            "default": false
+          },
+          "has_agreement": {
+            "type": "boolean",
+            "title": "Has Agreement",
+            "default": false
+          },
+          "has_kfs": {
+            "type": "boolean",
+            "title": "Has Kfs",
+            "default": false
+          },
+          "has_schedule_of_charges": {
+            "type": "boolean",
+            "title": "Has Schedule Of Charges",
+            "default": false
+          }
+        },
+        "type": "object",
+        "title": "EvidenceScoreRequest"
+      },
+      "ExplainRequest": {
+        "properties": {
+          "statement": {
+            "$ref": "#/components/schemas/Statement"
+          },
+          "language": {
+            "type": "string",
+            "title": "Language",
+            "description": "en, te, hi",
+            "default": "en"
+          }
+        },
+        "type": "object",
+        "required": [
+          "statement"
+        ],
+        "title": "ExplainRequest"
+      },
+      "ExplainResponse": {
+        "properties": {
+          "summary": {
+            "type": "string",
+            "title": "Summary"
+          },
+          "explanation": {
+            "type": "string",
+            "title": "Explanation"
+          },
+          "language": {
+            "type": "string",
+            "title": "Language"
+          }
+        },
+        "type": "object",
+        "required": [
+          "summary",
+          "explanation",
+          "language"
+        ],
+        "title": "ExplainResponse"
+      },
+      "FieldCheckRequest": {
+        "properties": {
+          "fields": {
+            "items": {
+              "$ref": "#/components/schemas/FieldItem"
+            },
+            "type": "array",
+            "title": "Fields"
+          },
+          "statement_lines": {
+            "items": {
+              "$ref": "#/components/schemas/app__models__verification__StatementLine"
+            },
+            "type": "array",
+            "title": "Statement Lines"
+          },
+          "statement": {
+            "items": {
+              "$ref": "#/components/schemas/app__models__verification__StatementLine"
+            },
+            "type": "array",
+            "title": "Statement"
+          }
+        },
+        "type": "object",
+        "title": "FieldCheckRequest"
+      },
+      "FieldCheckResponse": {
+        "properties": {
+          "confirmed": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Confirmed"
+          },
+          "mismatch": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Mismatch"
+          },
+          "low_confidence": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Low Confidence"
+          },
+          "requires_confirmation": {
+            "type": "boolean",
+            "title": "Requires Confirmation",
+            "default": false
+          }
+        },
+        "type": "object",
+        "title": "FieldCheckResponse"
+      },
+      "FieldItem": {
+        "properties": {
+          "field_name": {
+            "type": "string",
+            "title": "Field Name"
+          },
+          "value": {
+            "title": "Value"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source",
+            "default": "ocr"
+          },
+          "confidence": {
+            "type": "number",
+            "title": "Confidence",
+            "default": 1.0
+          }
+        },
+        "type": "object",
+        "required": [
+          "field_name",
+          "value"
+        ],
+        "title": "FieldItem"
+      },
+      "Finding": {
+        "properties": {
+          "code": {
+            "type": "string",
+            "title": "Code"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "rule_id": {
+            "type": "string",
+            "title": "Rule Id"
+          },
+          "amount_involved": {
+            "type": "number",
+            "title": "Amount Involved",
+            "default": 0.0
+          },
+          "confidence": {
+            "type": "string",
+            "title": "Confidence",
+            "description": "Confidence level: High, Medium, Possible",
+            "default": "High"
+          },
+          "tier_required": {
+            "type": "integer",
+            "title": "Tier Required",
+            "description": "1 for statement-only, 2 for agreement/KFS/schedule",
+            "default": 1
+          },
+          "charged_by": {
+            "type": "string",
+            "title": "Charged By",
+            "default": "lender"
+          },
+          "evidence_source": {
+            "type": "string",
+            "title": "Evidence Source",
+            "default": "lender_statement"
+          },
+          "complaint_target": {
+            "type": "string",
+            "title": "Complaint Target",
+            "default": "lender"
+          },
+          "requires_two_complaints": {
+            "type": "boolean",
+            "title": "Requires Two Complaints",
+            "default": false
+          },
+          "no_visit_alternatives": {
+            "items": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "type": "object"
+            },
+            "type": "array",
+            "title": "No Visit Alternatives"
+          },
+          "visit_required": {
+            "type": "boolean",
+            "title": "Visit Required",
+            "default": false
+          },
+          "printable_letter_available": {
+            "type": "boolean",
+            "title": "Printable Letter Available",
+            "default": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "code",
+          "message",
+          "rule_id"
+        ],
+        "title": "Finding"
+      },
+      "FraudCheckResult": {
+        "properties": {
+          "risk_score": {
+            "type": "integer",
+            "title": "Risk Score",
+            "description": "0 to 100 risk score"
+          },
+          "risk_level": {
+            "type": "string",
+            "title": "Risk Level",
+            "description": "LOW, MEDIUM, HIGH, CRITICAL"
+          },
+          "reasons": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Reasons"
+          },
+          "reason_codes": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Reason Codes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "risk_score",
+          "risk_level"
+        ],
+        "title": "FraudCheckResult"
+      },
+      "FraudPlaybookResult": {
+        "properties": {
+          "bank": {
+            "type": "string",
+            "title": "Bank"
+          },
+          "product": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Product"
+          },
+          "found": {
+            "type": "boolean",
+            "title": "Found"
+          },
+          "verification_status": {
+            "type": "string",
+            "title": "Verification Status",
+            "default": "unverified"
+          },
+          "official_domains": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Official Domains"
+          },
+          "channels": {
+            "items": {
+              "$ref": "#/components/schemas/BankChannel"
+            },
+            "type": "array",
+            "title": "Channels"
+          },
+          "phishing_report_email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Phishing Report Email"
+          },
+          "dispute_form_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Dispute Form Url"
+          },
+          "grievance_escalation": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Grievance Escalation"
+          },
+          "conflicts": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Conflicts"
+          },
+          "generic_steps": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Generic Steps"
+          },
+          "official_fraud_page_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Official Fraud Page Url"
+          },
+          "source_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Url"
+          },
+          "last_verified": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last Verified"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          }
+        },
+        "type": "object",
+        "required": [
+          "bank",
+          "found",
+          "message"
+        ],
+        "title": "FraudPlaybookResult"
+      },
+      "FraudTimelineRequest": {
+        "properties": {
+          "transaction_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Transaction Date"
+          },
+          "report_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Report Date"
+          },
+          "bank": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Bank"
+          },
+          "product": {
+            "type": "string",
+            "minLength": 1,
+            "title": "Product"
+          }
+        },
+        "type": "object",
+        "required": [
+          "transaction_date",
+          "report_date",
+          "bank",
+          "product"
+        ],
+        "title": "FraudTimelineRequest"
+      },
+      "GeneratorRequest": {
+        "properties": {
+          "borrower_name": {
+            "type": "string",
+            "title": "Borrower Name"
+          },
+          "borrower_phone_masked": {
+            "type": "string",
+            "title": "Borrower Phone Masked",
+            "description": "Masked phone number e.g. ******1234"
+          },
+          "borrower_email_masked": {
+            "type": "string",
+            "title": "Borrower Email Masked",
+            "description": "Masked email e.g. a***@domain.com"
+          },
+          "representative_name": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Representative Name"
+          },
+          "representative_relation": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Representative Relation"
+          },
+          "lender_name": {
+            "type": "string",
+            "title": "Lender Name"
+          },
+          "loan_account_number_masked": {
+            "type": "string",
+            "title": "Loan Account Number Masked",
+            "description": "Masked loan account number"
+          },
+          "language": {
+            "type": "string",
+            "title": "Language",
+            "description": "Language code: en, te, hi",
+            "default": "en"
+          },
+          "additional_notes": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Additional Notes"
+          }
+        },
+        "type": "object",
+        "required": [
+          "borrower_name",
+          "borrower_phone_masked",
+          "borrower_email_masked",
+          "lender_name",
+          "loan_account_number_masked"
+        ],
+        "title": "GeneratorRequest"
+      },
+      "GrievanceContactResult": {
+        "properties": {
+          "lender": {
+            "type": "string",
+            "title": "Lender"
+          },
+          "grievance_email": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Grievance Email"
+          },
+          "form_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Form Url"
+          },
+          "source_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Source Url"
+          },
+          "verified": {
+            "type": "boolean",
+            "title": "Verified",
+            "default": false
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "unverified"
+          },
+          "last_verified": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last Verified"
+          },
+          "snippet": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Snippet"
+          },
+          "manual_entry_required": {
+            "type": "boolean",
+            "title": "Manual Entry Required",
+            "default": false
+          },
+          "fallback_source_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fallback Source Url"
+          },
+          "allowed_domains": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Allowed Domains"
+          },
+          "entity_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Entity Type"
+          },
+          "known_sender_ids": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Known Sender Ids"
+          },
+          "official_domains": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Official Domains"
+          },
+          "schedule_of_charges_url": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Schedule Of Charges Url"
+          }
+        },
+        "type": "object",
+        "required": [
+          "lender"
+        ],
+        "title": "GrievanceContactResult"
+      },
+      "HTTPValidationError": {
+        "properties": {
+          "detail": {
+            "items": {
+              "$ref": "#/components/schemas/ValidationError"
+            },
+            "type": "array",
+            "title": "Detail"
+          }
+        },
+        "type": "object",
+        "title": "HTTPValidationError"
+      },
+      "IcsReminderRequest": {
+        "properties": {
+          "next_emi_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Next Emi Date"
+          },
+          "escalation_days": {
+            "type": "integer",
+            "title": "Escalation Days",
+            "default": 30
+          }
+        },
+        "type": "object",
+        "required": [
+          "next_emi_date"
+        ],
+        "title": "IcsReminderRequest"
+      },
+      "ImprovementSuggestion": {
+        "properties": {
+          "action": {
+            "type": "string",
+            "title": "Action"
+          },
+          "point_gain": {
+            "type": "integer",
+            "title": "Point Gain"
+          }
+        },
+        "type": "object",
+        "required": [
+          "action",
+          "point_gain"
+        ],
+        "title": "ImprovementSuggestion"
+      },
+      "LoanDetails": {
+        "properties": {
+          "emi_amount": {
+            "type": "number",
+            "title": "Emi Amount"
+          },
+          "due_day": {
+            "type": "integer",
+            "maximum": 31.0,
+            "minimum": 1.0,
+            "title": "Due Day"
+          },
+          "fee_cap": {
+            "type": "number",
+            "title": "Fee Cap"
+          },
+          "mandate_status": {
+            "type": "string",
+            "title": "Mandate Status",
+            "description": "ACTIVE, INACTIVE, FAILED",
+            "default": "ACTIVE"
+          },
+          "source_ref": {
+            "$ref": "#/components/schemas/SourceRef"
+          }
+        },
+        "type": "object",
+        "required": [
+          "emi_amount",
+          "due_day",
+          "fee_cap",
+          "source_ref"
+        ],
+        "title": "LoanDetails"
+      },
+      "LoanMetadata": {
+        "properties": {
+          "lender": {
+            "type": "string",
+            "title": "Lender"
+          },
+          "product": {
+            "type": "string",
+            "title": "Product"
+          },
+          "start_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Start Date"
+          },
+          "close_date": {
+            "type": "string",
+            "format": "date",
+            "title": "Close Date"
+          },
+          "agreed_charge_schedule": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "number"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Agreed Charge Schedule"
+          }
+        },
+        "type": "object",
+        "required": [
+          "lender",
+          "product",
+          "start_date",
+          "close_date"
+        ],
+        "title": "LoanMetadata"
+      },
+      "MandateGuidanceRequest": {
+        "properties": {
+          "app_id": {
+            "type": "string",
+            "title": "App Id",
+            "description": "Entity / App ID e.g. bajaj_finance, paytm, etc."
+          },
+          "rail": {
+            "type": "string",
+            "title": "Rail",
+            "description": "nach, ecs, upi_autopay, card_si, standing_instruction, unknown"
+          },
+          "loan_status": {
+            "type": "string",
+            "title": "Loan Status",
+            "description": "active, closed, unknown"
+          },
+          "language": {
+            "type": "string",
+            "title": "Language",
+            "description": "en, te, hi",
+            "default": "en"
+          },
+          "borrower_name": {
+            "type": "string",
+            "title": "Borrower Name"
+          },
+          "borrower_phone_masked": {
+            "type": "string",
+            "title": "Borrower Phone Masked",
+            "description": "******1234"
+          },
+          "borrower_email_masked": {
+            "type": "string",
+            "title": "Borrower Email Masked",
+            "description": "a***@domain.com"
+          },
+          "lender_name": {
+            "type": "string",
+            "title": "Lender Name"
+          },
+          "loan_account_number_masked": {
+            "type": "string",
+            "title": "Loan Account Number Masked",
+            "description": "******5678"
+          }
+        },
+        "type": "object",
+        "required": [
+          "app_id",
+          "rail",
+          "loan_status",
+          "borrower_name",
+          "borrower_phone_masked",
+          "borrower_email_masked",
+          "lender_name",
+          "loan_account_number_masked"
+        ],
+        "title": "MandateGuidanceRequest"
+      },
+      "MandateGuidanceResponse": {
+        "properties": {
+          "rail": {
+            "type": "string",
+            "title": "Rail"
+          },
+          "loan_status": {
+            "type": "string",
+            "title": "Loan Status"
+          },
+          "warning_message": {
+            "type": "string",
+            "title": "Warning Message"
+          },
+          "recommended_next_steps": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Recommended Next Steps"
+          },
+          "cancellation_instructions": {
+            "type": "string",
+            "title": "Cancellation Instructions"
+          },
+          "mandate_cancellation_letter": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Mandate Cancellation Letter"
+          },
+          "bank_return_complaint_letter": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Bank Return Complaint Letter"
+          },
+          "printable_available": {
+            "type": "boolean",
+            "title": "Printable Available",
+            "default": true
+          },
+          "share_option_available": {
+            "type": "boolean",
+            "title": "Share Option Available",
+            "default": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "rail",
+          "loan_status",
+          "warning_message",
+          "cancellation_instructions"
+        ],
+        "title": "MandateGuidanceResponse"
+      },
+      "MessageFraudRequest": {
+        "properties": {
+          "message": {
+            "type": "string",
+            "maxLength": 20000,
+            "title": "Message",
+            "default": ""
+          },
+          "sender": {
+            "type": "string",
+            "maxLength": 200,
+            "title": "Sender",
+            "default": ""
+          },
+          "urls": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Urls"
+          }
+        },
+        "type": "object",
+        "title": "MessageFraudRequest"
+      },
+      "PaymentProofRequest": {
+        "properties": {
+          "statement": {
+            "$ref": "#/components/schemas/Statement"
+          },
+          "proof_text": {
+            "type": "string",
+            "title": "Proof Text"
+          },
+          "proof_reference_number": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Proof Reference Number"
+          },
+          "proof_amount": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Proof Amount"
+          },
+          "proof_date": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Proof Date"
+          },
+          "proof_sender": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Proof Sender"
+          }
+        },
+        "type": "object",
+        "required": [
+          "statement",
+          "proof_text"
+        ],
+        "title": "PaymentProofRequest"
+      },
+      "ReplyClassifyRequest": {
+        "properties": {
+          "bank_reply_text": {
+            "type": "string",
+            "title": "Bank Reply Text"
+          }
+        },
+        "type": "object",
+        "required": [
+          "bank_reply_text"
+        ],
+        "title": "ReplyClassifyRequest"
+      },
+      "ReplyClassifyResponse": {
+        "properties": {
+          "category": {
+            "type": "string",
+            "title": "Category",
+            "description": "ACCEPTED, REJECTED, NEEDS_MORE_INFO, ESCALATED"
+          },
+          "confidence": {
+            "type": "number",
+            "title": "Confidence"
+          },
+          "reasoning": {
+            "type": "string",
+            "title": "Reasoning"
+          },
+          "required_documents": {
+            "items": {
+              "$ref": "#/components/schemas/RequestedDocument"
+            },
+            "type": "array",
+            "title": "Required Documents"
+          }
+        },
+        "type": "object",
+        "required": [
+          "category",
+          "confidence",
+          "reasoning"
+        ],
+        "title": "ReplyClassifyResponse"
+      },
+      "RequestedDocument": {
+        "properties": {
+          "type": {
+            "type": "string",
+            "title": "Type"
+          },
+          "reason": {
+            "type": "string",
+            "title": "Reason"
+          },
+          "deadline": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Deadline"
+          }
+        },
+        "type": "object",
+        "required": [
+          "type",
+          "reason"
+        ],
+        "title": "RequestedDocument"
+      },
+      "RoutePlanResponse": {
+        "properties": {
+          "case_type": {
+            "type": "string",
+            "title": "Case Type"
+          },
+          "lender": {
+            "type": "string",
+            "title": "Lender"
+          },
+          "app": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "App"
+          },
+          "paid": {
+            "type": "boolean",
+            "title": "Paid",
+            "default": false
+          },
+          "steps": {
+            "items": {
+              "$ref": "#/components/schemas/RouteStep"
+            },
+            "type": "array",
+            "title": "Steps"
+          }
+        },
+        "type": "object",
+        "required": [
+          "case_type",
+          "lender"
+        ],
+        "title": "RoutePlanResponse"
+      },
+      "RouteStep": {
+        "properties": {
+          "title": {
+            "type": "string",
+            "title": "Title"
+          },
+          "destination": {
+            "additionalProperties": {
+              "type": "string"
+            },
+            "type": "object",
+            "title": "Destination"
+          },
+          "what_to_send": {
+            "type": "string",
+            "title": "What To Send"
+          },
+          "what_is_required": {
+            "type": "string",
+            "title": "What Is Required"
+          },
+          "source": {
+            "type": "string",
+            "title": "Source",
+            "default": "RBI Master Direction & Ombudsman Framework 2026"
+          },
+          "verified_date": {
+            "type": "string",
+            "title": "Verified Date",
+            "default": "2026-12-06"
+          },
+          "compose_template": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Compose Template"
+          },
+          "copy_ready_fields": {
+            "anyOf": [
+              {
+                "additionalProperties": {
+                  "type": "string"
+                },
+                "type": "object"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Copy Ready Fields"
+          },
+          "instructions": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Instructions"
+          },
+          "no_visit_alternatives": {
+            "items": {
+              "additionalProperties": {
+                "type": "string"
+              },
+              "type": "object"
+            },
+            "type": "array",
+            "title": "No Visit Alternatives"
+          },
+          "visit_required": {
+            "type": "boolean",
+            "title": "Visit Required",
+            "default": false
+          },
+          "printable_letter_available": {
+            "type": "boolean",
+            "title": "Printable Letter Available",
+            "default": true
+          },
+          "share_option_available": {
+            "type": "boolean",
+            "title": "Share Option Available",
+            "default": true
+          }
+        },
+        "type": "object",
+        "required": [
+          "title",
+          "destination",
+          "what_to_send",
+          "what_is_required"
+        ],
+        "title": "RouteStep"
+      },
+      "SafetyResource": {
+        "properties": {
+          "name": {
+            "type": "string",
+            "title": "Name"
+          },
+          "contact": {
+            "type": "string",
+            "title": "Contact"
+          },
+          "last_verified": {
+            "type": "string",
+            "title": "Last Verified"
+          }
+        },
+        "type": "object",
+        "required": [
+          "name",
+          "contact",
+          "last_verified"
+        ],
+        "title": "SafetyResource"
+      },
+      "ScoreBreakdown": {
+        "properties": {
+          "source_reliability": {
+            "type": "integer",
+            "title": "Source Reliability",
+            "description": "Max 40"
+          },
+          "corroboration": {
+            "type": "integer",
+            "title": "Corroboration",
+            "description": "Max 25"
+          },
+          "completeness": {
+            "type": "integer",
+            "title": "Completeness",
+            "description": "Max 20"
+          },
+          "integrity": {
+            "type": "integer",
+            "title": "Integrity",
+            "description": "Max 15"
+          },
+          "total": {
+            "type": "integer",
+            "title": "Total"
+          },
+          "grade": {
+            "type": "string",
+            "title": "Grade",
+            "description": "Strong, Moderate, Weak, Insufficient"
+          },
+          "allowed_next_action": {
+            "type": "string",
+            "title": "Allowed Next Action"
+          },
+          "improvements": {
+            "items": {
+              "$ref": "#/components/schemas/ImprovementSuggestion"
+            },
+            "type": "array",
+            "title": "Improvements"
+          }
+        },
+        "type": "object",
+        "required": [
+          "source_reliability",
+          "corroboration",
+          "completeness",
+          "integrity",
+          "total",
+          "grade",
+          "allowed_next_action"
+        ],
+        "title": "ScoreBreakdown"
+      },
+      "ShieldAnalyzeRequest": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "age_group": {
+            "type": "string",
+            "title": "Age Group",
+            "description": "minor, adult, unknown",
+            "default": "unknown"
+          },
+          "has_paid": {
+            "type": "boolean",
+            "title": "Has Paid",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "title": "ShieldAnalyzeRequest"
+      },
+      "ShieldAnalyzeResponse": {
+        "properties": {
+          "risk_level": {
+            "type": "string",
+            "title": "Risk Level",
+            "description": "LOW, MEDIUM, HIGH, CRITICAL"
+          },
+          "coercion_signals": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Coercion Signals"
+          },
+          "action_plan": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Action Plan"
+          },
+          "resources": {
+            "items": {
+              "$ref": "#/components/schemas/SafetyResource"
+            },
+            "type": "array",
+            "title": "Resources"
+          },
+          "support_priority": {
+            "type": "boolean",
+            "title": "Support Priority",
+            "description": "True if self-harm or hopelessness detected",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "risk_level"
+        ],
+        "title": "ShieldAnalyzeResponse"
+      },
+      "SmsAlert": {
+        "properties": {
+          "sender": {
+            "type": "string",
+            "title": "Sender"
+          },
+          "timestamp": {
+            "type": "string",
+            "title": "Timestamp"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "extracted_amount": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Extracted Amount"
+          },
+          "extracted_account_masked": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Extracted Account Masked"
+          },
+          "source_ref": {
+            "$ref": "#/components/schemas/SourceRef"
+          },
+          "reason_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason Code"
+          },
+          "reason_narration": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason Narration"
+          },
+          "cause_category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cause Category"
+          },
+          "plain_language_meaning": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Plain Language Meaning"
+          },
+          "effect_on_verdict": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Effect On Verdict"
+          },
+          "recommended_claim": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recommended Claim"
+          },
+          "is_reject": {
+            "type": "boolean",
+            "title": "Is Reject",
+            "default": false
+          },
+          "supports_refund": {
+            "type": "boolean",
+            "title": "Supports Refund",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "sender",
+          "timestamp",
+          "message",
+          "source_ref"
+        ],
+        "title": "SmsAlert"
+      },
+      "SmsRequest": {
+        "properties": {
+          "sender": {
+            "type": "string",
+            "title": "Sender"
+          },
+          "message": {
+            "type": "string",
+            "title": "Message"
+          },
+          "timestamp": {
+            "type": "string",
+            "title": "Timestamp"
+          }
+        },
+        "type": "object",
+        "required": [
+          "sender",
+          "message",
+          "timestamp"
+        ],
+        "title": "SmsRequest"
+      },
+      "SourceRef": {
+        "properties": {
+          "page": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Page",
+            "description": "Page number for PDFs"
+          },
+          "line": {
+            "anyOf": [
+              {
+                "type": "integer"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Line",
+            "description": "Line number or row index"
+          },
+          "raw_snippet": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Raw Snippet",
+            "description": "Original raw text snippet"
+          }
+        },
+        "type": "object",
+        "title": "SourceRef"
+      },
+      "SpeakRequest": {
+        "properties": {
+          "text": {
+            "type": "string",
+            "title": "Text"
+          },
+          "language_code": {
+            "type": "string",
+            "title": "Language Code",
+            "default": "hi-IN"
+          }
+        },
+        "type": "object",
+        "required": [
+          "text"
+        ],
+        "title": "SpeakRequest"
+      },
+      "SpeakResponse": {
+        "properties": {
+          "audio_base64": {
+            "type": "string",
+            "title": "Audio Base64"
+          },
+          "content_type": {
+            "type": "string",
+            "title": "Content Type",
+            "default": "audio/wav"
+          }
+        },
+        "type": "object",
+        "required": [
+          "audio_base64"
+        ],
+        "title": "SpeakResponse"
+      },
+      "StatelessGuidanceRequest": {
+        "properties": {
+          "ticket": {
+            "$ref": "#/components/schemas/TicketSnapshot"
+          }
+        },
+        "type": "object",
+        "required": [
+          "ticket"
+        ],
+        "title": "StatelessGuidanceRequest"
+      },
+      "StatelessGuidanceResponse": {
+        "properties": {
+          "next_best_action": {
+            "type": "string",
+            "title": "Next Best Action"
+          },
+          "rationale": {
+            "type": "string",
+            "title": "Rationale"
+          },
+          "ombudsman_prefill": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Ombudsman Prefill"
+          }
+        },
+        "type": "object",
+        "required": [
+          "next_best_action",
+          "rationale",
+          "ombudsman_prefill"
+        ],
+        "title": "StatelessGuidanceResponse"
+      },
+      "StatelessReplyIngestRequest": {
+        "properties": {
+          "ticket": {
+            "$ref": "#/components/schemas/TicketSnapshot"
+          },
+          "lender_message": {
+            "type": "string",
+            "title": "Lender Message"
+          }
+        },
+        "type": "object",
+        "required": [
+          "ticket",
+          "lender_message"
+        ],
+        "title": "StatelessReplyIngestRequest"
+      },
+      "StatelessReplyIngestResponse": {
+        "properties": {
+          "event_type": {
+            "type": "string",
+            "title": "Event Type",
+            "default": "LENDER_RESPONSE"
+          },
+          "extracted_reference": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Extracted Reference"
+          },
+          "extracted_refund_amount": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Extracted Refund Amount"
+          },
+          "suggested_response": {
+            "type": "string",
+            "title": "Suggested Response"
+          },
+          "updated_ticket_status": {
+            "type": "string",
+            "title": "Updated Ticket Status"
+          }
+        },
+        "type": "object",
+        "required": [
+          "suggested_response",
+          "updated_ticket_status"
+        ],
+        "title": "StatelessReplyIngestResponse"
+      },
+      "Statement": {
+        "properties": {
+          "account_number_masked": {
+            "type": "string",
+            "title": "Account Number Masked"
+          },
+          "bank_name": {
+            "type": "string",
+            "title": "Bank Name"
+          },
+          "statement_period_start": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Statement Period Start"
+          },
+          "statement_period_end": {
+            "anyOf": [
+              {
+                "type": "string",
+                "format": "date"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Statement Period End"
+          },
+          "transactions": {
+            "items": {
+              "$ref": "#/components/schemas/Transaction"
+            },
+            "type": "array",
+            "title": "Transactions"
+          },
+          "loans": {
+            "items": {
+              "$ref": "#/components/schemas/LoanDetails"
+            },
+            "type": "array",
+            "title": "Loans"
+          },
+          "source_ref": {
+            "$ref": "#/components/schemas/SourceRef"
+          }
+        },
+        "type": "object",
+        "required": [
+          "account_number_masked",
+          "bank_name",
+          "source_ref"
+        ],
+        "title": "Statement"
+      },
+      "TicketSnapshot": {
+        "properties": {
+          "ticket_id": {
+            "type": "string",
+            "title": "Ticket Id",
+            "default": "stateless-ticket"
+          },
+          "case_type": {
+            "type": "string",
+            "title": "Case Type",
+            "default": "default"
+          },
+          "status": {
+            "type": "string",
+            "title": "Status",
+            "default": "draft"
+          },
+          "age_days": {
+            "type": "integer",
+            "title": "Age Days",
+            "default": 0
+          },
+          "evidence_grade": {
+            "type": "string",
+            "title": "Evidence Grade",
+            "default": "moderate"
+          },
+          "attestation_true": {
+            "type": "boolean",
+            "title": "Attestation True",
+            "default": false
+          },
+          "last_event_type": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Last Event Type"
+          },
+          "masked_data": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Masked Data"
+          }
+        },
+        "type": "object",
+        "title": "TicketSnapshot"
+      },
+      "Transaction": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "title": "Date"
+          },
+          "amount": {
+            "type": "number",
+            "title": "Amount"
+          },
+          "description": {
+            "type": "string",
+            "title": "Description"
+          },
+          "balance": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Balance"
+          },
+          "type": {
+            "type": "string",
+            "title": "Type",
+            "description": "DEBIT or CREDIT",
+            "default": "DEBIT"
+          },
+          "source_ref": {
+            "$ref": "#/components/schemas/SourceRef"
+          },
+          "reason_code": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason Code"
+          },
+          "reason_narration": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Reason Narration"
+          },
+          "cause_category": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Cause Category"
+          },
+          "plain_language_meaning": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Plain Language Meaning"
+          },
+          "effect_on_verdict": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Effect On Verdict"
+          },
+          "recommended_claim": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Recommended Claim"
+          },
+          "is_reject": {
+            "type": "boolean",
+            "title": "Is Reject",
+            "default": false
+          },
+          "supports_refund": {
+            "type": "boolean",
+            "title": "Supports Refund",
+            "default": false
+          },
+          "gst_amount": {
+            "type": "number",
+            "title": "Gst Amount",
+            "default": 0.0
+          }
+        },
+        "type": "object",
+        "required": [
+          "date",
+          "amount",
+          "description",
+          "source_ref"
+        ],
+        "title": "Transaction"
+      },
+      "TranscribeResponse": {
+        "properties": {
+          "transcript": {
+            "type": "string",
+            "title": "Transcript"
+          },
+          "detected_language": {
+            "type": "string",
+            "title": "Detected Language"
+          },
+          "confidence": {
+            "type": "number",
+            "title": "Confidence"
+          },
+          "parsed_numbers": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Parsed Numbers"
+          },
+          "number_confidence": {
+            "type": "number",
+            "title": "Number Confidence",
+            "default": 1.0
+          },
+          "fallback_suggestion": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Fallback Suggestion"
+          }
+        },
+        "type": "object",
+        "required": [
+          "transcript",
+          "detected_language",
+          "confidence"
+        ],
+        "title": "TranscribeResponse"
+      },
+      "ValidationError": {
+        "properties": {
+          "loc": {
+            "items": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "integer"
+                }
+              ]
+            },
+            "type": "array",
+            "title": "Location"
+          },
+          "msg": {
+            "type": "string",
+            "title": "Message"
+          },
+          "type": {
+            "type": "string",
+            "title": "Error Type"
+          },
+          "input": {
+            "title": "Input"
+          },
+          "ctx": {
+            "type": "object",
+            "title": "Context"
+          }
+        },
+        "type": "object",
+        "required": [
+          "loc",
+          "msg",
+          "type"
+        ],
+        "title": "ValidationError"
+      },
+      "VerificationTrace": {
+        "properties": {
+          "masked_field_counts": {
+            "additionalProperties": {
+              "type": "integer"
+            },
+            "type": "object",
+            "title": "Masked Field Counts"
+          },
+          "rule_ids_matched": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Rule Ids Matched"
+          },
+          "llm_steps_used": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Llm Steps Used"
+          },
+          "arithmetic_used_llm": {
+            "type": "boolean",
+            "title": "Arithmetic Used Llm",
+            "default": false
+          }
+        },
+        "type": "object",
+        "title": "VerificationTrace"
+      },
+      "VerifyRequest": {
+        "properties": {
+          "institution_type": {
+            "type": "string",
+            "title": "Institution Type",
+            "default": "nbfc"
+          },
+          "statement_lines": {
+            "items": {
+              "$ref": "#/components/schemas/app__models__verification__StatementLine"
+            },
+            "type": "array",
+            "title": "Statement Lines"
+          },
+          "statement": {
+            "anyOf": [
+              {},
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Statement"
+          },
+          "agreement_has_penal_terms": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Agreement Has Penal Terms"
+          },
+          "gst_rate": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Gst Rate",
+            "default": "0.0"
+          },
+          "has_agreement": {
+            "type": "boolean",
+            "title": "Has Agreement",
+            "default": false
+          },
+          "has_kfs": {
+            "type": "boolean",
+            "title": "Has Kfs",
+            "default": false
+          },
+          "has_schedule_of_charges": {
+            "type": "boolean",
+            "title": "Has Schedule Of Charges",
+            "default": false
+          }
+        },
+        "type": "object",
+        "title": "VerifyRequest"
+      },
+      "VerifyResponse": {
+        "properties": {
+          "verdict": {
+            "type": "string",
+            "title": "Verdict",
+            "description": "Verdict",
+            "default": "EXCESS_CHARGE"
+          },
+          "reasons": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array",
+            "title": "Reasons"
+          },
+          "findings": {
+            "items": {
+              "$ref": "#/components/schemas/Finding"
+            },
+            "type": "array",
+            "title": "Findings"
+          },
+          "total_refund_due": {
+            "type": "number",
+            "title": "Total Refund Due",
+            "default": 0.0
+          },
+          "refund_amount": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Refund Amount"
+          },
+          "missing_agreement_data": {
+            "type": "boolean",
+            "title": "Missing Agreement Data",
+            "default": false
+          },
+          "missing_data": {
+            "anyOf": [
+              {
+                "items": {
+                  "type": "string"
+                },
+                "type": "array"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Missing Data"
+          },
+          "evidence_tier": {
+            "type": "integer",
+            "title": "Evidence Tier",
+            "description": "1 = Statement only, 2 = Statement + Agreement/KFS/Schedule",
+            "default": 1
+          },
+          "trace": {
+            "$ref": "#/components/schemas/VerificationTrace"
+          },
+          "two_complaint_cases": {
+            "items": {
+              "additionalProperties": true,
+              "type": "object"
+            },
+            "type": "array",
+            "title": "Two Complaint Cases"
+          }
+        },
+        "type": "object",
+        "title": "VerifyResponse"
+      },
+      "VoiceTurnRequest": {
+        "properties": {
+          "session_id": {
+            "type": "string",
+            "title": "Session Id",
+            "default": "default_session"
+          },
+          "user_utterance": {
+            "type": "string",
+            "title": "User Utterance",
+            "default": ""
+          },
+          "language": {
+            "type": "string",
+            "title": "Language",
+            "description": "en, te, hi",
+            "default": "en"
+          },
+          "current_slots": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Current Slots"
+          },
+          "awaiting_confirmation": {
+            "type": "boolean",
+            "title": "Awaiting Confirmation",
+            "default": false
+          },
+          "ui_confirmed": {
+            "type": "boolean",
+            "title": "Ui Confirmed",
+            "description": "True only if explicit UI button click confirmation was received",
+            "default": false
+          }
+        },
+        "type": "object",
+        "title": "VoiceTurnRequest"
+      },
+      "VoiceTurnResponse": {
+        "properties": {
+          "next_prompt_text": {
+            "type": "string",
+            "title": "Next Prompt Text"
+          },
+          "slots": {
+            "additionalProperties": true,
+            "type": "object",
+            "title": "Slots"
+          },
+          "awaiting_confirmation": {
+            "type": "boolean",
+            "title": "Awaiting Confirmation"
+          },
+          "ui_action": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Ui Action"
+          },
+          "warning": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Warning"
+          }
+        },
+        "type": "object",
+        "required": [
+          "next_prompt_text",
+          "slots",
+          "awaiting_confirmation"
+        ],
+        "title": "VoiceTurnResponse"
+      },
+      "app__models__debits__StatementLine": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "format": "date",
+            "title": "Date"
+          },
+          "narration": {
+            "type": "string",
+            "title": "Narration"
+          },
+          "amount": {
+            "anyOf": [
+              {
+                "type": "number"
+              },
+              {
+                "type": "string"
+              }
+            ],
+            "title": "Amount"
+          },
+          "mandate_reference": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Mandate Reference"
+          },
+          "is_closed_loan": {
+            "anyOf": [
+              {
+                "type": "boolean"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Is Closed Loan",
+            "default": false
+          }
+        },
+        "type": "object",
+        "required": [
+          "date",
+          "narration",
+          "amount"
+        ],
+        "title": "StatementLine"
+      },
+      "app__models__verification__StatementLine": {
+        "properties": {
+          "date": {
+            "type": "string",
+            "title": "Date"
+          },
+          "description": {
+            "type": "string",
+            "title": "Description"
+          },
+          "amount": {
+            "type": "number",
+            "title": "Amount"
+          },
+          "is_penal": {
+            "type": "boolean",
+            "title": "Is Penal",
+            "default": false
+          },
+          "gst_amount": {
+            "type": "number",
+            "title": "Gst Amount",
+            "default": 0.0
+          },
+          "statement_source": {
+            "anyOf": [
+              {
+                "type": "string"
+              },
+              {
+                "type": "null"
+              }
+            ],
+            "title": "Statement Source",
+            "default": "lender_statement"
+          }
+        },
+        "type": "object",
+        "required": [
+          "date",
+          "description",
+          "amount"
+        ],
+        "title": "StatementLine"
+      }
+    }
+  }
+}

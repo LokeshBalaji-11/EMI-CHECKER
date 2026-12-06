@@ -1,0 +1,11 @@
+.env
+.env.local
+.env.*.local
+.venv/
+venv/
+__pycache__/
+node_modules/
+.next/
+*.db
+*.sqlite3
+.playwright-mcp/

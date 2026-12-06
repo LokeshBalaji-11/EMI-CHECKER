@@ -1,0 +1,22 @@
+source_url: "https://cybercrime.gov.in/"
+last_verified: "2026-12-05"
+verification_status: unverified
+quick_exit: "Close this page or switch to a neutral page if you need to leave quickly."
+steps:
+  - "You are not to blame. Do not pay or reply to threats."
+  - "Keep evidence such as messages, call details and screenshots. Do not forward intimate images."
+  - "Report threatening messages using the platform's report feature and the national cybercrime portal."
+  - "For intimate images, use Take It Down (under 18) or StopNCII (adults); do not upload the image here."
+  - "If money was sent, contact your bank through its official app or website and call 1930 promptly."
+  - "Talk to a trusted adult who can help you stay safe."
+resources:
+  - name: National Cyber Crime Reporting Portal
+    url: "https://cybercrime.gov.in/"
+  - name: Cyber Crime Helpline
+    value: "1930"
+  - name: Take It Down
+    url: "https://takeitdown.ncmec.org/"
+  - name: StopNCII
+    url: "https://stopncii.org/"
+  - name: Childline
+    value: "1098"

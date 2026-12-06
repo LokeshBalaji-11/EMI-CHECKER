@@ -1,0 +1,1 @@
+path = "ClearEMI/frontend/app/page.tsx"; c = open(path, encoding="utf-8").read().replace("import AsciiRain from \x27@/components/originkit/ui/ascii-rain\x27;", "import Tornado from \x27@/components/originkit/ui/tornado\x27;").replace("<AsciiRain />", "<Tornado />"); open(path, "w", encoding="utf-8").write(c)
